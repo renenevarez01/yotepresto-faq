@@ -41,7 +41,7 @@ for c in categories:
                 f"### {a['title']}\n"
                 f"Fuente: {a['html_url']}\n"
                 f"Actualizado: {a['updated_at']}\n\n"
-                f"{h.handle(a['body'] or '')}\n\n---\n"
+                f"{body}\n\n---\n"
             )
 
 with open("docs/faq.md", "w", encoding="utf-8") as f:
