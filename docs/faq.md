@@ -742,7 +742,7 @@ En yotepresto puedes abonar a capital, adelantar uno o varios pagos y liquidar a
 
 Ahora bien, es importante comprender cuándo es ideal optar por una u otra opción. Aquí te lo explicamos en detalle.
 
-## **Abono a capital**
+#### **Abono a capital**
 
 Esta opción es ideal si tu objetivo es terminar más rápido de lo planeado y pagar menos intereses.
 
@@ -764,7 +764,7 @@ Si deseas realizar un abono a capital, es indispensable que hayas realizado tu i
 
 En caso de no cumplir estas instrucciones, el pago será aplicado como adelanto de pago.
 
-## **Adelantar pagos**
+#### **Adelantar pagos**
 
 Esta opción es ideal cuando tienes recursos suficientes para adelantar una o varias mensualidades.
 
@@ -782,7 +782,7 @@ El monto que abonas cuando adelantas pagos se aplica en las mensualidades más p
 
 **Importante:** para evitar el cobro automático, realiza tu adelanto al menos 3 días hábiles antes de tu próximo pago.
 
-## **Liquidación anticipada**
+#### **Liquidación anticipada**
 
 Esta opción es ideal cuando deseas ahorrarte la mayor cantidad de intereses posible.
 
@@ -802,43 +802,43 @@ Al liquidar anticipadamente:
 
 **Importante:** si deseas liquidar anticipadamente tu crédito, deberás hacerlo al menos 3 días hábiles antes de tu siguiente fecha de pago para que podamos cancelar el próximo cargo automático.
 
-## **¿Cuándo realizar un pago extraordinario?**
+#### **¿Cuándo realizar un pago extraordinario?**
 
 Para que quede más claro, aquí detallamos con cuánta anticipación debes hacer tu pago, según la opción que elijas:
 
 **Importante:** una vez aplicado un pago, no podrá modificarse, ya que se envía directamente la parte proporcional a cada uno de los inversionistas que fondearon tu crédito.
 
-## **Preguntas frecuentes**
+#### **Preguntas frecuentes**
 
-### ¿Puedo liquidar anticipadamente?
+#### ¿Puedo liquidar anticipadamente?
 
 Sí, puedes liquidar anticipadamente sin penalización alguna.
 
-### ¿Cuándo debo realizar mi liquidación anticipada?
+#### ¿Cuándo debo realizar mi liquidación anticipada?
 
 Debes realizar tu liquidación anticipada al menos 3 días hábiles antes de tu siguiente fecha de pago.
 
-### ¿Cómo hago mi liquidación anticipada?
+#### ¿Cómo hago mi liquidación anticipada?
 
 Para hacer tu liquidación anticipada entra a tu cuenta de yotepresto, dirígete al apartado de **Pagos** , selecciona **Liquidar crédito** y sigue las instrucciones. Para más información, consulta [**cómo liquidar anticipadamente**](https://centrodeayuda.yotepresto.com/hc/es-419/articles/46023559787149--Puedo-liquidar-anticipadamente-mi-cr%C3%A9dito-en-yotepresto).
 
-### ¿Puedo abonar a capital?
+#### ¿Puedo abonar a capital?
 
 Sí, puedes abonar a capital para reducir tu deuda y terminar de pagar más rápido.
 
-### ¿Cuándo puedo abonar a capital?
+#### ¿Cuándo puedo abonar a capital?
 
 Si quieres abonar a capital, debes hacerlo al menos 15 días naturales antes de tu siguiente fecha de pago.
 
-### ¿Cómo hago un abono a capital?
+#### ¿Cómo hago un abono a capital?
 
 Para hacer un abono a capital entra a tu cuenta de yotepresto, dirígete al apartado de **Pagos** , selecciona **Abonar a capital** y sigue las instrucciones que ahí te indicaremos. Para más información, consulta [**cómo abonar a capital**](https://centrodeayuda.yotepresto.com/hc/es-419/articles/46022163731213--Puedo-abonar-a-capital-en-yotepresto).
 
-### Si hago un abono a capital, ¿se ajusta el monto de mis próximas mensualidades?
+#### Si hago un abono a capital, ¿se ajusta el monto de mis próximas mensualidades?
 
 No, el monto a pagar en las mensualidades subsecuentes no cambia.
 
-### Si los intereses son sobre saldo insoluto, ¿por qué no baja mi mensualidad al abonar a capital?
+#### Si los intereses son sobre saldo insoluto, ¿por qué no baja mi mensualidad al abonar a capital?
 
 Tu crédito se amortiza sobre saldos insolutos con mensualidades fijas (capital + intereses) **definidas desde el inicio.** Puedes consultar los montos en tu tabla de amortización.
 
@@ -982,7 +982,7 @@ Las principales ventajas de abonar a capital son las siguientes:
 
 
 
-## **¿Cómo hacer un abono a capital en yotepresto?**
+#### **¿Cómo hacer un abono a capital en yotepresto?**
 
 Si deseas hacer un abono a capital, sigue estos pasos:
 
@@ -1012,7 +1012,7 @@ Si deseas realizar un abono a capital, es indispensable que hayas realizado tu i
 
 En caso de no cumplir estas instrucciones, el pago será aplicado como adelanto de pago.
 
-## **¿Qué debes tener en cuenta?**
+#### **¿Qué debes tener en cuenta?**
 
 Antes de hacer un abono a capital, es muy importante que consideres lo siguiente:
 
@@ -1028,7 +1028,7 @@ Antes de hacer un abono a capital, es muy importante que consideres lo siguiente
 
 
 
-## **¿Cuándo realizar un pago extraordinario?**
+#### **¿Cuándo realizar un pago extraordinario?**
 
 Para que quede más claro, aquí detallamos con cuánta anticipación debes hacer tu pago, según la opción que elijas:
 
@@ -1059,7 +1059,7 @@ Las principales ventajas de adelantar pagos son las siguientes:
 
 
 
-## **¿Cómo hacer un adelanto de pago en yotepresto?**
+#### **¿Cómo hacer un adelanto de pago en yotepresto?**
 
 Si deseas adelantar pagos, sigue estos pasos:
 
@@ -1085,7 +1085,7 @@ Si deseas adelantar pagos, sigue estos pasos:
 
 **Importante:** puedes adelantar pagos por lo menos **3 días hábiles antes de tu fecha de pago**. Una vez aplicado, el pago no puede revertirse, ya que se reparte de inmediato entre los inversionistas que fondearon tu crédito.
 
-## **¿Qué debes tener en cuenta?**
+#### **¿Qué debes tener en cuenta?**
 
 Antes de adelantar pagos, es muy importante que consideres lo siguiente:
 
@@ -1105,7 +1105,7 @@ Antes de adelantar pagos, es muy importante que consideres lo siguiente:
 
 
 
-## **¿Cuándo realizar un pago extraordinario?**
+#### **¿Cuándo realizar un pago extraordinario?**
 
 Para que quede más claro, aquí detallamos con cuánta anticipación debes hacer tu pago, según la opción que elijas:
 
@@ -1142,7 +1142,7 @@ Las principales ventajas de liquidar anticipadamente son las siguientes:
 
 **Importante:** puedes liquidar por lo menos **3 días hábiles antes de tu próxima fecha de pago**.
 
-## **¿Cómo liquidar anticipadamente mi crédito en yotepresto?**
+#### **¿Cómo liquidar anticipadamente mi crédito en yotepresto?**
 
 Si deseas liquidar de forma anticipada tu crédito, sigue estos pasos:
 
@@ -1164,7 +1164,7 @@ Si deseas liquidar de forma anticipada tu crédito, sigue estos pasos:
 
 **Importante:** una vez aplicado, el pago no puede revertirse, ya que se reparte de inmediato entre los inversionistas que fondearon tu crédito.
 
-## **¿Qué debes tener en cuenta?**
+#### **¿Qué debes tener en cuenta?**
 
 Antes de hacer tu liquidación anticipada, es muy importante que consideres lo siguiente:
 
@@ -1180,7 +1180,7 @@ Antes de hacer tu liquidación anticipada, es muy importante que consideres lo s
 
 
 
-## **¿Cuándo realizar un pago extraordinario?**
+#### **¿Cuándo realizar un pago extraordinario?**
 
 Para que quede más claro, aquí detallamos con cuánta anticipación debes hacer tu pago, según la opción que elijas:
 
@@ -2217,15 +2217,13 @@ Actualizado: 2026-11-24T18:18:30Z
 
 Estamos seguros de que quieres saber si yotepresto.com es confiable, por eso aquí te presentamos 10 razones que lo demuestran:
 
-## **1\. Somos una institución autorizada y supervisada por la autoridad**
+#### **1\. Somos una institución autorizada y supervisada por la autoridad**
 
-## 
-
-Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que somos una Institución de Financiamiento Colectivo (IFC) autorizada y supervisada por la Comisión Nacional Bancaria y de Valores ([**CNBV**](https://www.gob.mx/cnbv)), así como por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros ([**Condusef**](https://www.condusef.gob.mx/)).
+#### Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que somos una Institución de Financiamiento Colectivo (IFC) autorizada y supervisada por la Comisión Nacional Bancaria y de Valores ([**CNBV**](https://www.gob.mx/cnbv)), así como por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros ([**Condusef**](https://www.condusef.gob.mx/)).
 
 [**Aquí**](http://www.dof.gob.mx/nota_detalle.php?codigo=5651693&fecha=11/05/2022) puedes consultar el oficio publicado en el Diario Oficial de la Federación (DOF) mediante el cual la autoridad otorga a yotepresto.com la autorización para operar como IFC.
 
-## **2\. Nuestros resultados**
+#### **2\. Nuestros resultados**
 
 ‍
 
@@ -2237,7 +2235,7 @@ Gracias a la confianza de nuestros acreditados e inversionistas, estos son los r
 
 Asimismo, somos parte de la Asociación de Plataformas de Fondeo Colectivo (AFICO), la cual agrupa a las principales plataformas de crowdfunding en México con el objetivo de promover dicho modelo estableciendo códigos, prácticas y lineamientos para el sano desarrollo y crecimiento del sector.
 
-## **3\. 96.2 por ciento de nuestros acreditados pagan a tiempo**
+#### **3\. 96.2 por ciento de nuestros acreditados pagan a tiempo**
 
 **‍**
 
@@ -2253,7 +2251,7 @@ Si deseas conocer a detalle qué filtros utilizamos para autorizar o rechazar un
 
 ‍
 
-## **4\. Te ofrecemos un amplio margen de diversificación**
+#### **4\. Te ofrecemos un amplio margen de diversificación**
 
 ‍
 
@@ -2277,7 +2275,7 @@ Si todavía tienes dudas, aquí te compartimos una tabla comparativa que te ayud
 
 ‍
 
-## **5\. Tenemos un estricto proceso de selección**
+#### **5\. Tenemos un estricto proceso de selección**
 
 ‍
 
@@ -2313,7 +2311,7 @@ Un dato importante que debes saber es que yotepresto.com es la IFC de préstamos
 
 ‍
 
-## **6\. Reconocidos medios y periodistas destacan nuestro modelo**
+#### **6\. Reconocidos medios y periodistas destacan nuestro modelo**
 
 **‍**
 
@@ -2321,7 +2319,7 @@ Reconocidos medios de comunicación como [**El Financiero**](http://www.elfinanc
 
 ‍
 
-## **7\. Nuestra comunidad nos respalda**
+#### **7\. Nuestra comunidad nos respalda**
 
 **‍**
 
@@ -2333,7 +2331,7 @@ Prueba de ello son las [**historias de éxito**](https://cdn-blog.yotepresto.com
 
 ‍
 
-## **8\. Obtuvimos la calificación más alta en transparencia**
+#### **8\. Obtuvimos la calificación más alta en transparencia**
 
 ‍
 
@@ -2341,7 +2339,7 @@ En materia de transparencia financiera, Condusef otorgó a yotepresto.com una ca
 
 ‍‍
 
-## **9\. Hemos generado más de 1,000 millones de pesos en rendimientos**
+#### **9\. Hemos generado más de 1,000 millones de pesos en rendimientos**
 
 **‍**
 
@@ -2349,7 +2347,7 @@ En apenas 11 años hemos entregado más de 1,000 millones de pesos en rendimient
 
 ‍
 
-## **10\. Protegemos tus datos**
+#### **10\. Protegemos tus datos**
 
 ‍
 
@@ -2397,22 +2395,20 @@ El p2p lending es una modalidad de crowdfunding que conecta directamente a perso
 
 El objetivo de este modelo es disminuir signiﬁcativamente los costos de los intermediarios ﬁnancieros tradicionales, como los bancos, por ejemplo. Así, el que pide un crédito puede pagar menos intereses y el que invierte puede ganar mejores rendimientos que los que ofrecen los instrumentos tradicionales.
 
-## **Un esquema exitoso**
+#### **Un esquema exitoso**
 
 Esta modalidad de crowdfunding ha demostrado ser una alternativa exitosa y conﬁable en préstamos personales e inversión. Tan sólo en Estados Unidos, las dos empresas más grandes de este tipo han colocado billones de dólares en créditos personales.
 
-## **¿Por qué es buena idea invertir en yotepresto?**
+#### **¿Por qué es buena idea invertir en yotepresto?**
 
-## 
-
-Generalmente, los instrumentos que ofrecen atractivos rendimientos suelen requerir elevados montos de inversión, capacidad de correr grandes riesgos y un profundo conocimiento de los mercados ﬁnancieros.
+#### Generalmente, los instrumentos que ofrecen atractivos rendimientos suelen requerir elevados montos de inversión, capacidad de correr grandes riesgos y un profundo conocimiento de los mercados ﬁnancieros.
 
   
 Por otro lado, los instrumentos que son más sencillos, accesibles y con menor grado de riesgo suelen ofrecer bajos rendimientos, incluso, inferiores a la inﬂación.
 
-## **Ventajas de invertir en yotepresto.com**
+#### **Ventajas de invertir en yotepresto.com**
 
-## **Sobre yotepresto.com**
+#### **Sobre yotepresto.com**
 
 Somos una ﬁntech mexicana y nuestro objetivo es que las personas tengan oportunidad de acceder a una alternativa más atractiva, transparente y justa en créditos personales e inversiones.
 
@@ -2723,7 +2719,7 @@ Actualizado: 2026-11-28T02:41:11Z
 
 Sí. A partir del 1 de enero de 2026, yotepresto está obligado a realizar las retenciones correspondientes de ISR e IVA sobre los intereses que reciben los inversionistas, así como a emitirles las constancias de retención correspondientes. Esto, con base en lo establecido en la Ley de Ingresos de la Federación 2026.
 
-## **¿Cuánto me retiene yotepresto de impuestos?**
+#### **¿Cuánto me retiene yotepresto de impuestos?**
 
 Conforme a la ley, yotepresto debe:
 
@@ -2737,7 +2733,7 @@ Conforme a la ley, yotepresto debe:
 
 
 
-## **¿Dónde puedo ver las retenciones?**
+#### **¿Dónde puedo ver las retenciones?**
 
 Las retenciones serán visibles en varios apartados para mayor claridad:  
 
@@ -2758,9 +2754,9 @@ Las retenciones serán visibles en varios apartados para mayor claridad:
 
 
 
-## **¿Cómo puedo obtener mis constancias de retención?**
+#### **¿Cómo puedo obtener mis constancias de retención?**
 
-### Paso 1
+#### Paso 1
 
 Primero deberás confirmar o actualizar tu información fiscal. Para hacerlo:
 
@@ -2772,7 +2768,7 @@ Primero deberás confirmar o actualizar tu información fiscal. Para hacerlo:
 
 Si cuentas con un RFC válido, te generaremos tus constancias de retención, las cuales se emitirán dentro de los primeros 5 días hábiles del mes siguiente. Si no cuentas con un RFC válido, las operaciones se emitirán con el RFC genérico de público en general.
 
-### Paso 2
+#### Paso 2
 
 Una vez que hayas confirmado o actualizado tu información, podrás descargar tus constancias siguiendo esta ruta: **Ajustes** > **Información fiscal** > **Comprobantes fiscales**
 
