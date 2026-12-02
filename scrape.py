@@ -1,4 +1,4 @@
-import requests, html2text
+import re, requests, html2text
 
 API = "https://centrodeayuda.yotepresto.com/api/v2/help_center/es-419"
 
@@ -36,6 +36,7 @@ for c in categories:
             key=lambda a: (a["position"], a["title"]),
         )
         for a in arts:
+            body = re.sub(r"^#+\s*", "#### ", h.handle(a["body"] or ""), flags=re.M)
             out.append(
                 f"### {a['title']}\n"
                 f"Fuente: {a['html_url']}\n"
