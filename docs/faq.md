@@ -4,7 +4,7 @@
 
 ### ¿Cómo ingresar de forma segura a tu cuenta de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4417394888077--C%C3%B3mo-ingresar-de-forma-segura-a-tu-cuenta-de-yotepresto-com
-Actualizado: 2026-12-02T18:50:56Z
+Actualizado: 2026-12-03T22:47:24Z
 
 Antes de ingresar a tu perfil de yotepresto.com, verifica lo siguiente:
 
@@ -23,7 +23,7 @@ Recuerda que nosotros no pedimos enganches ni anticipos y que sólo te contactam
 
 ### ¿Cuáles son los requisitos para obtener un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653121677--Cu%C3%A1les-son-los-requisitos-para-obtener-un-pr%C3%A9stamo
-Actualizado: 2026-12-02T04:59:59Z
+Actualizado: 2026-12-03T21:34:06Z
 
 Tenemos tres requisitos indispensables:
 
@@ -40,7 +40,7 @@ Tenemos tres requisitos indispensables:
 
 ### ¿Cuánto tardan en dar respuesta?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653141901--Cu%C3%A1nto-tardan-en-dar-respuesta
-Actualizado: 2026-11-30T02:08:43Z
+Actualizado: 2026-12-03T21:34:45Z
 
 Cuando completes tu solicitud, inmediatamente te diremos si tu crédito está preaprobado. De ser así, te pediremos que subas tu documentación.
 
@@ -64,7 +64,7 @@ No. En yotepresto.com nunca revelamos la identidad de nuestros usuarios ni sus d
 
 ### ¿Cuánto puedo pedir?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660088461--Cu%C3%A1nto-puedo-pedir
-Actualizado: 2026-12-01T18:00:19Z
+Actualizado: 2026-12-03T15:46:46Z
 
 Puedes solicitar de $10,000 a $425,000 pesos. El monto aprobado dependerá de tu capacidad de pago mensual y el plazo que elijas.
 
@@ -73,7 +73,7 @@ Puedes solicitar de $10,000 a $425,000 pesos. El monto aprobado dependerá de tu
 
 ### ¿Cómo puedo verificar el estatus de mi solicitud?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645152781--C%C3%B3mo-puedo-verificar-el-estatus-de-mi-solicitud
-Actualizado: 2026-11-13T22:05:53Z
+Actualizado: 2026-12-03T03:00:03Z
 
 Dentro de la sección “Mis trámites” te indicaremos el progreso de tu solicitud, en qué estado se encuentra y lo que hace falta para finalizarla.
 
@@ -382,7 +382,7 @@ Si no tienes ninguno de estos documentos o el negocio es informal, no será posi
 
 ### ¿Puedo pedir un préstamo para consolidar mis deudas?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412736083725--Puedo-pedir-un-pr%C3%A9stamo-para-consolidar-mis-deudas
-Actualizado: 2026-12-01T15:12:14Z
+Actualizado: 2026-12-03T21:50:59Z
 
 Sí, de hecho, la mayoría de nuestros acreditados solicitan un préstamo con nosotros para consolidar deudas de tarjetas de crédito y préstamos personales bancarios.
 
@@ -629,7 +629,7 @@ Importante: en caso de que no termines tu solicitud, ésta se cancelará automá
 
 ### Me equivoqué al subir mi información, ¿que puedo hacer?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412838078989-Me-equivoqu%C3%A9-al-subir-mi-informaci%C3%B3n-que-puedo-hacer
-Actualizado: 2026-11-26T22:15:54Z
+Actualizado: 2026-12-03T18:11:04Z
 
 Deberás adjuntar tu documentación directamente en tu perfil, para hacerlo, inicia sesión con tu correo y contraseña. Tu documentación tendrá que ser escaneada o foto, de preferencia, en formato PDF y cada archivo debe ser menor a 5 MB.
 
@@ -638,7 +638,7 @@ Deberás adjuntar tu documentación directamente en tu perfil, para hacerlo, ini
 
 ### ¿Por qué fue rechazada mi solicitud?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412844750861--Por-qu%C3%A9-fue-rechazada-mi-solicitud
-Actualizado: 2026-11-27T02:59:25Z
+Actualizado: 2026-12-03T00:53:01Z
 
 Somos muy estrictos al momento de autorizar los préstamos porque el dinero que los fondea proviene de personas como tú, que desean prestarle a personas con un excelente comportamiento financiero.
 
@@ -1211,7 +1211,7 @@ Recuerda que nosotros no pedimos enganches ni anticipos y que sólo te contactam
 
 ### ¿Cómo puedo pagar mi préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412842091789--C%C3%B3mo-puedo-pagar-mi-pr%C3%A9stamo
-Actualizado: 2026-11-07T03:50:30Z
+Actualizado: 2026-12-03T21:27:39Z
 
 Para facilitarte la vida, te hacemos un cargo automático cada mes a tu cuenta bancaria. De esta forma no se te olvida tu fecha límite y evitas intereses moratorios o cuotas por pago tardío.
 
@@ -1261,7 +1261,7 @@ Actualizado: 2026-10-21T19:10:42Z
 
 ### Mi cuenta está bloqueada
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412855998989-Mi-cuenta-est%C3%A1-bloqueada
-Actualizado: 2026-10-21T19:04:46Z
+Actualizado: 2026-12-03T16:07:04Z
 
 Tu cuenta se bloquea por inactividad o por registrar varios intentos fallidos de inicio de sesión. Para desbloquearla, por favor, envía la siguiente información al correo de [ayuda@yotepresto.com](mailto:ayuda@yotepresto.com) con el asunto "Desbloqueo de cuenta":
 
@@ -1773,7 +1773,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### Mi Token: ¿para qué sirve y cómo activarlo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360055620852-Mi-Token-para-qu%C3%A9-sirve-y-c%C3%B3mo-activarlo
-Actualizado: 2026-11-28T00:33:12Z
+Actualizado: 2026-12-03T13:34:35Z
 
 Activa tu token para autorizar tus préstamos y transacciones más fácil y rápido, aquí te explicamos paso a paso cómo hacerlo:
 
@@ -1782,7 +1782,7 @@ Activa tu token para autorizar tus préstamos y transacciones más fácil y ráp
 
 ### Reglas de diversificación
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360052038472-Reglas-de-diversificaci%C3%B3n
-Actualizado: 2026-12-02T22:47:54Z
+Actualizado: 2026-12-03T16:08:13Z
 
 Por motivos regulatorios y para ayudarte a reducir el riesgo, debemos asegurarnos de que todos nuestros inversionistas diversifiquen sus préstamos de acuerdo a las siguientes reglas que nos marca la ley:
 
@@ -2552,7 +2552,7 @@ Además, si tu cuenta tiene un valor de 20 mil pesos o más, puedes activar nues
 
 ### ¿Qué son las órdenes y cómo funcionan?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360057737451--Qu%C3%A9-son-las-%C3%B3rdenes-y-c%C3%B3mo-funcionan
-Actualizado: 2026-12-01T05:10:30Z
+Actualizado: 2026-12-03T22:14:05Z
 
 Para ofrecerte una mejor experiencia, introducimos una mejora con la que podrás saber cuáles de tus órdenes de préstamos (o instrucciones de inversión) fueron procesadas, cuáles están en proceso y, de ser el caso, cuáles fueron declinadas en el día en curso.
 
