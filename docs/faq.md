@@ -4,7 +4,7 @@
 
 ### ¿Cómo ingresar de forma segura a tu cuenta de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4417394888077--C%C3%B3mo-ingresar-de-forma-segura-a-tu-cuenta-de-yotepresto-com
-Actualizado: 2026-12-03T22:47:24Z
+Actualizado: 2026-12-04T06:51:54Z
 
 Antes de ingresar a tu perfil de yotepresto.com, verifica lo siguiente:
 
@@ -40,7 +40,7 @@ Tenemos tres requisitos indispensables:
 
 ### ¿Cuánto tardan en dar respuesta?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653141901--Cu%C3%A1nto-tardan-en-dar-respuesta
-Actualizado: 2026-12-03T21:34:45Z
+Actualizado: 2026-12-04T02:31:13Z
 
 Cuando completes tu solicitud, inmediatamente te diremos si tu crédito está preaprobado. De ser así, te pediremos que subas tu documentación.
 
@@ -64,7 +64,7 @@ No. En yotepresto.com nunca revelamos la identidad de nuestros usuarios ni sus d
 
 ### ¿Cuánto puedo pedir?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660088461--Cu%C3%A1nto-puedo-pedir
-Actualizado: 2026-12-03T15:46:46Z
+Actualizado: 2026-12-04T03:13:00Z
 
 Puedes solicitar de $10,000 a $425,000 pesos. El monto aprobado dependerá de tu capacidad de pago mensual y el plazo que elijas.
 
@@ -319,7 +319,7 @@ Sí, puedes solicitar vía correo electrónico la terminación del contrato de a
 
 ### ¿Cuáles son los requisitos para obtener un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412551642765--Cu%C3%A1les-son-los-requisitos-para-obtener-un-pr%C3%A9stamo
-Actualizado: 2026-12-01T23:09:29Z
+Actualizado: 2026-12-03T23:17:50Z
 
 Tenemos tres requisitos indispensables:
 
@@ -1782,7 +1782,7 @@ Activa tu token para autorizar tus préstamos y transacciones más fácil y ráp
 
 ### Reglas de diversificación
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360052038472-Reglas-de-diversificaci%C3%B3n
-Actualizado: 2026-12-03T16:08:13Z
+Actualizado: 2026-12-03T23:21:05Z
 
 Por motivos regulatorios y para ayudarte a reducir el riesgo, debemos asegurarnos de que todos nuestros inversionistas diversifiquen sus préstamos de acuerdo a las siguientes reglas que nos marca la ley:
 
@@ -1963,7 +1963,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### ¿Cómo se calculan los intereses que gano en yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015196372--C%C3%B3mo-se-calculan-los-intereses-que-gano-en-yotepresto-com
-Actualizado: 2026-09-01T17:51:43Z
+Actualizado: 2026-12-04T03:00:40Z
 
 Los intereses que recibes cada mes por los préstamos que realizaste con nosotros se calculan sobre saldos pendientes de capital, es decir, sobre saldos insolutos.
 
@@ -2650,7 +2650,7 @@ En caso de que alguien se atrase en sus pagos, nosotros gestionaremos la cobranz
 
 ### ¿Qué pasa si el deudor fallece?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872432--Qu%C3%A9-pasa-si-el-deudor-fallece
-Actualizado: 2026-11-28T02:39:49Z
+Actualizado: 2026-12-04T12:19:19Z
 
 yotepresto tiene contratada una póliza de seguro deudor que cubre el 100 por ciento del saldo de capital adeudado por todos sus acreditados en caso de fallecimiento.
 
