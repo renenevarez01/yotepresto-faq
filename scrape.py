@@ -40,7 +40,7 @@ for c in categories:
             out.append(
                 f"### {a['title']}\n"
                 f"Fuente: {a['html_url']}\n"
-                f"Actualizado: {a['updated_at']}\n\n"
+                f"Actualizado: {a.get('edited_at') or a['updated_at']}\n\n"
                 f"{body}\n\n---\n"
             )
 
