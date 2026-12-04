@@ -4,7 +4,7 @@
 
 ### ¿Cómo ingresar de forma segura a tu cuenta de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4417394888077--C%C3%B3mo-ingresar-de-forma-segura-a-tu-cuenta-de-yotepresto-com
-Actualizado: 2026-12-04T06:51:54Z
+Actualizado: 2022-10-27T21:35:09Z
 
 Antes de ingresar a tu perfil de yotepresto.com, verifica lo siguiente:
 
@@ -23,7 +23,7 @@ Recuerda que nosotros no pedimos enganches ni anticipos y que sólo te contactam
 
 ### ¿Cuáles son los requisitos para obtener un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653121677--Cu%C3%A1les-son-los-requisitos-para-obtener-un-pr%C3%A9stamo
-Actualizado: 2026-12-03T21:34:06Z
+Actualizado: 2026-09-17T15:55:11Z
 
 Tenemos tres requisitos indispensables:
 
@@ -40,7 +40,7 @@ Tenemos tres requisitos indispensables:
 
 ### ¿Cuánto tardan en dar respuesta?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653141901--Cu%C3%A1nto-tardan-en-dar-respuesta
-Actualizado: 2026-12-04T02:31:13Z
+Actualizado: 2026-09-17T15:55:11Z
 
 Cuando completes tu solicitud, inmediatamente te diremos si tu crédito está preaprobado. De ser así, te pediremos que subas tu documentación.
 
@@ -55,7 +55,7 @@ El periodo de fondeo puede tomar de 1 a 25 días; sin embargo, las solicitudes s
 
 ### ¿Los inversionistas pueden consultar mis datos personales?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660071053--Los-inversionistas-pueden-consultar-mis-datos-personales
-Actualizado: 2026-11-07T20:21:15Z
+Actualizado: 2026-09-17T15:55:11Z
 
 No. En yotepresto.com nunca revelamos la identidad de nuestros usuarios ni sus datos personales como nombre, dirección, teléfonos o referencias. Nos tomamos muy en serio la privacidad de todos, tanto de nuestros inversionistas como de nuestros acreditados.
 
@@ -64,7 +64,7 @@ No. En yotepresto.com nunca revelamos la identidad de nuestros usuarios ni sus d
 
 ### ¿Cuánto puedo pedir?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660088461--Cu%C3%A1nto-puedo-pedir
-Actualizado: 2026-12-04T03:13:00Z
+Actualizado: 2025-08-08T18:21:02Z
 
 Puedes solicitar de $10,000 a $425,000 pesos. El monto aprobado dependerá de tu capacidad de pago mensual y el plazo que elijas.
 
@@ -73,7 +73,7 @@ Puedes solicitar de $10,000 a $425,000 pesos. El monto aprobado dependerá de tu
 
 ### ¿Cómo puedo verificar el estatus de mi solicitud?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645152781--C%C3%B3mo-puedo-verificar-el-estatus-de-mi-solicitud
-Actualizado: 2026-12-03T03:00:03Z
+Actualizado: 2026-09-17T15:55:17Z
 
 Dentro de la sección “Mis trámites” te indicaremos el progreso de tu solicitud, en qué estado se encuentra y lo que hace falta para finalizarla.
 
@@ -82,7 +82,7 @@ Dentro de la sección “Mis trámites” te indicaremos el progreso de tu solic
 
 ### ¿Qué pasa si mi solicitud no se fondea al 100 por ciento?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660149773--Qu%C3%A9-pasa-si-mi-solicitud-no-se-fondea-al-100-por-ciento
-Actualizado: 2026-11-27T19:15:30Z
+Actualizado: 2026-09-17T15:55:11Z
 
 En caso de que tu préstamo no sea fondeado en su totalidad, podrás acceder a los recursos que hayas conseguido siempre y cuando superen los $10,000 pesos y firmes digitalmente los documentos de formalización (contrato, pagaré, autorización de cargo domiciliado). De ser así, nosotros ajustaremos automáticamente tu plan de pagos de acuerdo al monto que hayas obtenido.
 
@@ -91,7 +91,7 @@ En caso de que tu préstamo no sea fondeado en su totalidad, podrás acceder a l
 
 ### ¿Cuáles son los plazos en los que puedo pagar mi préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653266189--Cu%C3%A1les-son-los-plazos-en-los-que-puedo-pagar-mi-pr%C3%A9stamo
-Actualizado: 2026-11-24T16:23:31Z
+Actualizado: 2026-09-17T15:55:11Z
 
 Los plazos son a 6, 12, 18, 24, 30 ó 36 meses.
 
@@ -100,7 +100,7 @@ Los plazos son a 6, 12, 18, 24, 30 ó 36 meses.
 
 ### ¿Todos los meses pago la misma cantidad?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653304333--Todos-los-meses-pago-la-misma-cantidad
-Actualizado: 2026-11-27T02:37:58Z
+Actualizado: 2026-09-17T15:55:17Z
 
 Así es, todos tus pagos son por el mismo monto mes a mes. La cuota del primer periodo es la única que puede variar dependiendo de la fecha del pago.
 
@@ -111,7 +111,7 @@ Asimismo, por tu comodidad y seguridad, haremos el cargo automático a tu cuenta
 
 ### ¿Puedo cambiar la cantidad a pagar mes a mes?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653324301--Puedo-cambiar-la-cantidad-a-pagar-mes-a-mes
-Actualizado: 2026-11-24T16:24:36Z
+Actualizado: 2026-09-17T15:55:12Z
 
 No, la cantidad que pagarás cada mes se establece en el contrato de crédito que deberás firmar digitalmente para formalizar tu crédito. En caso de que tengas problemas para completar tu pago mensual, llámanos y veremos cómo podemos ayudarte.
 
@@ -120,7 +120,7 @@ No, la cantidad que pagarás cada mes se establece en el contrato de crédito qu
 
 ### ¿Cómo se calcula mi tasa?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645316237--C%C3%B3mo-se-calcula-mi-tasa
-Actualizado: 2026-11-30T18:02:30Z
+Actualizado: 2026-09-17T15:55:12Z
 
 Para autorizar tu solicitud y asignarte una calificación, realizamos un análisis muy completo de tu perfil, sobre todo en los siguientes puntos:  
 ‍
@@ -143,7 +143,7 @@ Entre más y mejor información nos proporciones, será más fácil autorizar tu
 
 ### ¿Puedo pedir más de un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645348365--Puedo-pedir-m%C3%A1s-de-un-pr%C3%A9stamo
-Actualizado: 2026-11-17T18:10:13Z
+Actualizado: 2026-09-17T15:55:12Z
 
 Solamente puedes tener un préstamo activo o una solicitud con nosotros. Una vez que pagues tu préstamo, puedes solicitar otro.
 
@@ -152,7 +152,7 @@ Solamente puedes tener un préstamo activo o una solicitud con nosotros. Una vez
 
 ### ¿Cómo puedo pagar mi préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653428109--C%C3%B3mo-puedo-pagar-mi-pr%C3%A9stamo
-Actualizado: 2026-11-25T19:29:23Z
+Actualizado: 2022-10-11T23:33:35Z
 
 Para facilitarte la vida, te hacemos un cargo automático cada mes a tu cuenta bancaria. De esta forma no se te olvida tu fecha límite y evitas intereses moratorios o cuotas por pago tardío.
 
@@ -170,7 +170,7 @@ En caso de que no tengas fondos en tu cuenta el día de pago, puedes utilizar la
 
 ### ¿Pueden depositar mi préstamo en una cuenta que no esté a mi nombre?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645404301--Pueden-depositar-mi-pr%C3%A9stamo-en-una-cuenta-que-no-est%C3%A9-a-mi-nombre
-Actualizado: 2026-11-10T07:43:00Z
+Actualizado: 2026-09-17T15:55:18Z
 
 No, por tu seguridad sólo podemos depositar tu préstamo en una cuenta bancaria que esté a tu nombre.
 
@@ -188,7 +188,7 @@ Sí puedes, pero te sugerimos dejar pasar 6 meses para que tengas oportunidad de
 
 ### ¿Qué tasas y comisiones cobran?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645434253--Qu%C3%A9-tasas-y-comisiones-cobran
-Actualizado: 2026-11-30T18:02:57Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Nuestras tasas son de 8.90% a 38.90% anual. La tasa que te asignaremos dependerá del proceso de evaluación y calificación de nuestra área de crédito.  
 ‍
@@ -209,7 +209,7 @@ Existen comisiones para los acreditados que no pagan a tiempo sus cuotas. Para c
 
 ### ¿Qué pasa si no pago o me atraso en mis cuotas?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645472269--Qu%C3%A9-pasa-si-no-pago-o-me-atraso-en-mis-cuotas
-Actualizado: 2026-11-20T22:23:46Z
+Actualizado: 2026-09-17T15:55:41Z
 
 La comunidad de yotepresto.com sólo puede ser exitosa y autosustentable si disminuimos al mínimo la cartera vencida, de esa forma mantenemos la confianza de los inversionistas y ellos reciben rendimientos convenientes por su dinero.
 
@@ -236,7 +236,7 @@ Si llegas a tener un problema para pagar, contáctanos para buscar una solución
 
 ### ¿Cómo firmo el pagaré y los contratos?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645481997--C%C3%B3mo-firmo-el-pagar%C3%A9-y-los-contratos
-Actualizado: 2026-10-29T08:10:08Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Cuando concluya el fondeo de tu préstamo, te compartiremos en tu perfil los formatos que deberás firmar digitalmente con tu usuario y contraseña para formalizar el crédito. Una vez que lo hagas, te enviaremos los recursos a tu cuenta bancaria.
 
@@ -259,7 +259,7 @@ Los documentos que firmarás son:
 
 ### Soy empleado de gobierno, ¿me pueden prestar?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660461581-Soy-empleado-de-gobierno-me-pueden-prestar
-Actualizado: 2026-10-11T03:59:07Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Por el momento no. Desafortunadamente muchos empleados de gobierno tienen adeudos con financieras que les retiran recursos directamente de su nómina, por lo que no tenemos forma de conocer sus ingresos libres. Esperamos pronto tener una solución para ellos, pero por ahora no es posible.
 
@@ -268,7 +268,7 @@ Por el momento no. Desafortunadamente muchos empleados de gobierno tienen adeudo
 
 ### Si un acreditado fallece, ¿está cubierta la deuda?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645517581-Si-un-acreditado-fallece-est%C3%A1-cubierta-la-deuda
-Actualizado: 2026-10-17T13:40:19Z
+Actualizado: 2026-09-17T15:55:41Z
 
 En el triste caso de que esto pasara, la deuda queda pagada por un seguro que nosotros tenemos contratado. Los familiares del fallecido deben acreditar los hechos con un acta de defunción oficial para que el seguro pague el capital insoluto (no los intereses). Este proceso puede tardar hasta 120 días hábiles.
 
@@ -277,7 +277,7 @@ En el triste caso de que esto pasara, la deuda queda pagada por un seguro que no
 
 ### ¿Qué edad debo tener para ser candidato a un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653585421--Qu%C3%A9-edad-debo-tener-para-ser-candidato-a-un-pr%C3%A9stamo
-Actualizado: 2026-09-29T19:39:16Z
+Actualizado: 2024-12-03T23:43:58Z
 
 De 21 a 69 años.
 
@@ -286,7 +286,7 @@ De 21 a 69 años.
 
 ### ¿Está regulada la operación de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645534733--Est%C3%A1-regulada-la-operaci%C3%B3n-de-yotepresto-com
-Actualizado: 2026-09-29T16:13:52Z
+Actualizado: 2026-09-17T15:55:10Z
 
 Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que somos una Institución de Financiamiento Colectivo (IFC) autorizada conforme a la Ley para Regular las Instituciones de Tecnología Financiera y supervisada por la Comisión Nacional Bancaria y de Valores (CNBV) y por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (Condusef). Número de autorización: [**P127/2021**](http://www.dof.gob.mx/nota_detalle.php?codigo=5651693&fecha=11/05/2022)
 
@@ -295,7 +295,7 @@ Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que som
 
 ### ¿En qué consiste el periodo de fondeo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660525581--En-qu%C3%A9-consiste-el-periodo-de-fondeo
-Actualizado: 2026-11-27T19:05:53Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Una vez que aceptes las condiciones de tu crédito, comenzará la etapa de fondeo. En ese momento, los inversionistas podrán observar tu perfil crediticio (sin datos personales), así como el plazo y la tasa de tu préstamo.
 
@@ -308,7 +308,7 @@ En caso de llegar a los 25 días y no se complete el fondeo, podrás aceptar el 
 
 ### ¿Puedo cancelar el contrato?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/21712730534157--Puedo-cancelar-el-contrato
-Actualizado: 2026-11-29T21:53:52Z
+Actualizado: 2026-09-17T14:12:32Z
 
 Sí, puedes solicitar vía correo electrónico la terminación del contrato de adhesión correspondiente hasta 30 días después de haberse emitido un aviso de modificación del contrato, en caso de que esto ocurra. Cabe señalar que dicho aviso te será informado. En estos términos, podrás solicitar la terminación del contrato sin responsabilidad alguna y bajo las condiciones originalmente pactadas, debiendo cubrir, de ser el caso, los adeudos que se generen hasta el término de la operación o del servicio sin que ello implique el cobro de alguna penalización.
 
@@ -319,7 +319,7 @@ Sí, puedes solicitar vía correo electrónico la terminación del contrato de a
 
 ### ¿Cuáles son los requisitos para obtener un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412551642765--Cu%C3%A1les-son-los-requisitos-para-obtener-un-pr%C3%A9stamo
-Actualizado: 2026-12-03T23:17:50Z
+Actualizado: 2026-09-17T15:55:04Z
 
 Tenemos tres requisitos indispensables:
 
@@ -336,7 +336,7 @@ Tenemos tres requisitos indispensables:
 
 ### No tengo historial crediticio, ¿puedo pedir un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412571023629-No-tengo-historial-crediticio-puedo-pedir-un-pr%C3%A9stamo
-Actualizado: 2026-10-07T16:58:52Z
+Actualizado: 2026-09-17T15:55:11Z
 
 No. Sólo autorizamos solicitudes de préstamos realizadas por personas con un excelente historial crediticio.
 
@@ -345,7 +345,7 @@ No. Sólo autorizamos solicitudes de préstamos realizadas por personas con un e
 
 ### Soy empleado de gobierno, ¿me pueden prestar?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412570524429-Soy-empleado-de-gobierno-me-pueden-prestar
-Actualizado: 2026-11-03T11:41:40Z
+Actualizado: 2026-09-17T15:55:10Z
 
 Por el momento no. Desafortunadamente muchos empleados de gobierno tienen adeudos con financieras que les retiran recursos directamente de su nómina, por lo que no tenemos forma de conocer sus ingresos libres. Esperamos pronto tener una solución para ellos, pero por ahora no es posible.
 
@@ -354,7 +354,7 @@ Por el momento no. Desafortunadamente muchos empleados de gobierno tienen adeudo
 
 ### No tengo comprobantes de ingresos, ¿qué puedo hacer?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412720338573-No-tengo-comprobantes-de-ingresos-qu%C3%A9-puedo-hacer
-Actualizado: 2026-11-21T06:25:54Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Puedes subir tu estado de cuenta para validar tus ingresos, junto con tu comprobante de actividad fiscal.
 
@@ -363,7 +363,7 @@ Puedes subir tu estado de cuenta para validar tus ingresos, junto con tu comprob
 
 ### Tengo un negocio o trabajo independiente
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412735943181-Tengo-un-negocio-o-trabajo-independiente
-Actualizado: 2026-10-02T22:51:18Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Si tienes un negocio o trabajas de manera independiente, necesitaremos un comprobante de tu actividad, que puede ser cualquiera de los siguientes:
 
@@ -382,7 +382,7 @@ Si no tienes ninguno de estos documentos o el negocio es informal, no será posi
 
 ### ¿Puedo pedir un préstamo para consolidar mis deudas?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412736083725--Puedo-pedir-un-pr%C3%A9stamo-para-consolidar-mis-deudas
-Actualizado: 2026-12-03T21:50:59Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Sí, de hecho, la mayoría de nuestros acreditados solicitan un préstamo con nosotros para consolidar deudas de tarjetas de crédito y préstamos personales bancarios.
 
@@ -393,7 +393,7 @@ Si quieres pedir tu crédito para consolidar deudas, al momento de realizar tu s
 
 ### No estoy en México, ¿me pueden prestar?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412720477325-No-estoy-en-M%C3%A9xico-me-pueden-prestar
-Actualizado: 2026-12-02T16:29:43Z
+Actualizado: 2026-09-17T15:55:41Z
 
 No, actualmente nuestro servicio sólo está disponible en México.
 
@@ -402,7 +402,7 @@ No, actualmente nuestro servicio sólo está disponible en México.
 
 ### ¿Qué tasas y comisiones cobran?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412578194317--Qu%C3%A9-tasas-y-comisiones-cobran
-Actualizado: 2026-11-17T20:11:42Z
+Actualizado: 2026-09-17T15:55:12Z
 
 Nuestras tasas son de 8.90% a 38.90% anual. La tasa que te asignaremos dependerá del proceso de evaluación y calificación de nuestra área de crédito.  
 ‍
@@ -423,7 +423,7 @@ Existen comisiones para los acreditados que no pagan a tiempo sus cuotas. Para c
 
 ### ¿Cuánto tardan en dar respuesta?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412552077965--Cu%C3%A1nto-tardan-en-dar-respuesta
-Actualizado: 2026-09-18T00:14:39Z
+Actualizado: 2026-09-17T15:55:04Z
 
 Cuando completes tu solicitud, inmediatamente te diremos si tu crédito está preaprobado. De ser así, te pediremos que subas tu documentación.
 
@@ -438,7 +438,7 @@ El periodo de fondeo puede tomar de 1 a 25 días; sin embargo, las solicitudes s
 
 ### ¿Cada cuándo son mis pagos?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412736200845--Cada-cu%C3%A1ndo-son-mis-pagos
-Actualizado: 2026-11-17T23:12:51Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Los pagos de tu préstamo son mensuales y siempre son por la misma cantidad. Asimismo, por tu comodidad y seguridad, los pagos son domiciliados a tu cuenta bancaria.
 
@@ -456,7 +456,7 @@ No. En yotepresto.com nunca revelamos la identidad de nuestros usuarios ni sus d
 
 ### ¿Cuáles son los plazos en los que puedo pagar mi préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412543685389--Cu%C3%A1les-son-los-plazos-en-los-que-puedo-pagar-mi-pr%C3%A9stamo
-Actualizado: 2026-10-06T00:01:45Z
+Actualizado: 2026-09-17T15:55:09Z
 
 Los plazos son a 6, 12, 18, 24, 30 ó 36 meses.
 
@@ -562,7 +562,7 @@ Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que som
 
 ### ¿En qué consiste el periodo de fondeo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412578469645--En-qu%C3%A9-consiste-el-periodo-de-fondeo
-Actualizado: 2026-10-27T20:42:45Z
+Actualizado: 2026-09-17T15:55:10Z
 
 Una vez que aceptes las condiciones de tu crédito, comenzará la etapa de fondeo. En ese momento, los inversionistas podrán observar tu perfil crediticio (sin datos personales), así como el plazo y la tasa de tu préstamo.
 
@@ -577,7 +577,7 @@ En caso de llegar a los 25 días y no se complete el fondeo, podrás aceptar el 
 
 ### Mi crédito está preaprobado, ¿qué documentos necesito?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412837835405-Mi-cr%C3%A9dito-est%C3%A1-preaprobado-qu%C3%A9-documentos-necesito
-Actualizado: 2026-11-13T23:25:56Z
+Actualizado: 2026-09-17T15:55:43Z
 
 Una vez tu crédito esté preaprobado, vas a necesitar los siguientes documentos:
 
@@ -594,7 +594,7 @@ Una vez tu crédito esté preaprobado, vas a necesitar los siguientes documentos
 
 ### ¿Cómo subo mis documentos?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412837926285--C%C3%B3mo-subo-mis-documentos
-Actualizado: 2026-11-28T02:55:34Z
+Actualizado: 2026-09-17T15:55:42Z
 
 Para subir tus documentos, sigue estos pasos:
 
@@ -609,7 +609,7 @@ Para subir tus documentos, sigue estos pasos:
 
 ### Sólo me falta un documento, ¿puedo continuar con mi trámite?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412844535053-S%C3%B3lo-me-falta-un-documento-puedo-continuar-con-mi-tr%C3%A1mite
-Actualizado: 2026-11-30T15:34:29Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Es muy importante contar con todos los documentos. Si no tienes alguno de ellos, no será posible continuar con el trámite.
 
@@ -618,7 +618,7 @@ Es muy importante contar con todos los documentos. Si no tienes alguno de ellos,
 
 ### No terminé mi solicitud, ¿cómo puedo continuar con mi trámite?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412844608653-No-termin%C3%A9-mi-solicitud-c%C3%B3mo-puedo-continuar-con-mi-tr%C3%A1mite
-Actualizado: 2026-11-28T02:54:37Z
+Actualizado: 2026-09-17T15:55:43Z
 
 Ingresa a tu cuenta con el correo y la contraseña que utilizaste para registrarte con nosotros y continúa con tu solicitud.
 
@@ -629,7 +629,7 @@ Importante: en caso de que no termines tu solicitud, ésta se cancelará automá
 
 ### Me equivoqué al subir mi información, ¿que puedo hacer?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412838078989-Me-equivoqu%C3%A9-al-subir-mi-informaci%C3%B3n-que-puedo-hacer
-Actualizado: 2026-12-03T18:11:04Z
+Actualizado: 2026-09-17T15:55:41Z
 
 Deberás adjuntar tu documentación directamente en tu perfil, para hacerlo, inicia sesión con tu correo y contraseña. Tu documentación tendrá que ser escaneada o foto, de preferencia, en formato PDF y cada archivo debe ser menor a 5 MB.
 
@@ -638,7 +638,7 @@ Deberás adjuntar tu documentación directamente en tu perfil, para hacerlo, ini
 
 ### ¿Por qué fue rechazada mi solicitud?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412844750861--Por-qu%C3%A9-fue-rechazada-mi-solicitud
-Actualizado: 2026-12-03T00:53:01Z
+Actualizado: 2023-09-01T16:57:15Z
 
 Somos muy estrictos al momento de autorizar los préstamos porque el dinero que los fondea proviene de personas como tú, que desean prestarle a personas con un excelente comportamiento financiero.
 
@@ -662,7 +662,7 @@ En el proceso de registro, hay un apartado que dice "CUPÓN", ahí deberás regi
 
 ### No puedo subir mis documentos
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412845226381-No-puedo-subir-mis-documentos
-Actualizado: 2026-11-13T20:10:58Z
+Actualizado: 2026-09-17T15:55:42Z
 
 Tu documentación tendrá que ser escaneada o foto, de preferencia, en formato PDF y cada archivo debe ser menor a 5 MB.
 
@@ -671,7 +671,7 @@ Tu documentación tendrá que ser escaneada o foto, de preferencia, en formato P
 
 ### Acepté la propuesta de crédito, ¿qué sigue?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412838677133-Acept%C3%A9-la-propuesta-de-cr%C3%A9dito-qu%C3%A9-sigue
-Actualizado: 2026-11-19T22:21:45Z
+Actualizado: 2026-09-17T15:55:42Z
 
 Una vez que aceptes las condiciones de tu crédito, comenzará la etapa de fondeo. En ese momento, los inversionistas podrán observar tu perfil crediticio (sin datos personales), así como el plazo y la tasa de tu préstamo.
 
@@ -684,7 +684,7 @@ En caso de llegar a los 25 días y no se complete el fondeo, podrás aceptar el 
 
 ### ¿Qué pasa si mi solicitud no se fondea al 100 por ciento?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412845303181--Qu%C3%A9-pasa-si-mi-solicitud-no-se-fondea-al-100-por-ciento
-Actualizado: 2026-11-17T23:33:39Z
+Actualizado: 2026-09-17T15:55:42Z
 
 En caso de que tu préstamo no sea fondeado en su totalidad, podrás acceder a los recursos que hayas conseguido siempre y cuando superen los $10,000 pesos y firmes digitalmente los documentos de formalización (contrato, pagaré, autorización de cargo domiciliado). De ser así, nosotros ajustaremos automáticamente tu plan de pagos de acuerdo al monto que hayas obtenido.
 
@@ -716,7 +716,7 @@ Los documentos que firmarás son:
 
 ### ¿Cómo puedo verificar el estatus de mi solicitud?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412838761229--C%C3%B3mo-puedo-verificar-el-estatus-de-mi-solicitud
-Actualizado: 2026-10-25T14:31:43Z
+Actualizado: 2026-09-17T15:55:42Z
 
 Dentro de la sección “Mis trámites” te indicaremos el progreso de tu solicitud, en qué estado se encuentra y lo que hace falta para finalizarla.
 
@@ -725,7 +725,7 @@ Dentro de la sección “Mis trámites” te indicaremos el progreso de tu solic
 
 ### Si cancelo la propuesta que me enviaron, ¿me penalizan?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4413272316685-Si-cancelo-la-propuesta-que-me-enviaron-me-penalizan
-Actualizado: 2026-12-01T18:56:41Z
+Actualizado: 2026-09-17T15:56:09Z
 
 De ninguna manera. No existe penalización alguna por cancelar tu propuesta.
 
@@ -736,7 +736,7 @@ De ninguna manera. No existe penalización alguna por cancelar tu propuesta.
 
 ### Abonar a capital, adelantar pagos o liquidar anticipadamente: ¿qué te conviene?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46023836903693-Abonar-a-capital-adelantar-pagos-o-liquidar-anticipadamente-qu%C3%A9-te-conviene
-Actualizado: 2026-12-01T16:43:30Z
+Actualizado: 2026-06-22T16:49:52Z
 
 En yotepresto puedes abonar a capital, adelantar uno o varios pagos y liquidar anticipadamente. En todos los casos, sin penalización alguna.
 
@@ -849,7 +849,7 @@ Al abonar a capital, se acorta el plazo del crédito, eliminando las últimas me
 
 ### Actualización de contratos, aviso de privacidad y términos y condiciones para acreditados
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/6819382976013-Actualizaci%C3%B3n-de-contratos-aviso-de-privacidad-y-t%C3%A9rminos-y-condiciones-para-acreditados
-Actualizado: 2026-11-15T13:50:16Z
+Actualizado: 2022-06-10T16:33:30Z
 
 El 11 de mayo de 2022 se publicó en el Diario Oficial de la Federación (DOF) el [**oficio**](https://www.dof.gob.mx/nota_detalle.php?codigo=5651693&fecha=11/05/2022#gsc.tab=0) mediante el cual la autoridad nos otorgó autorización para operar como una Institución de Financiamiento Colectivo (IFC).
 
@@ -966,7 +966,7 @@ Por tal motivo, así como para dar cumplimiento a los lineamientos establecidos 
 
 ### ¿Puedo abonar a capital en yotepresto?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46022163731213--Puedo-abonar-a-capital-en-yotepresto
-Actualizado: 2026-12-01T21:52:59Z
+Actualizado: 2026-06-22T16:51:36Z
 
 Sí, en yotepresto puedes abonar a capital sin penalización alguna.
 
@@ -1037,7 +1037,7 @@ Para que quede más claro, aquí detallamos con cuánta anticipación debes hace
 
 ### ¿Puedo adelantar pagos en yotepresto?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46023385726477--Puedo-adelantar-pagos-en-yotepresto
-Actualizado: 2026-10-19T13:26:52Z
+Actualizado: 2026-09-17T14:12:31Z
 
 Por supuesto que sí, en yotepresto puedes adelantar pagos sin ningún tipo de penalización.
 
@@ -1117,7 +1117,7 @@ Para que quede más claro, aquí detallamos con cuánta anticipación debes hace
 
 ### ¿Puedo liquidar anticipadamente mi crédito en yotepresto?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46023559787149--Puedo-liquidar-anticipadamente-mi-cr%C3%A9dito-en-yotepresto
-Actualizado: 2026-11-27T19:01:20Z
+Actualizado: 2026-05-20T21:10:32Z
 
 Sí, en yotepresto puedes liquidar tu crédito de manera anticipada sin penalización alguna.
 
@@ -1192,7 +1192,7 @@ Para que quede más claro, aquí detallamos con cuánta anticipación debes hace
 
 ### ¿Cómo ingresar de forma segura a tu cuenta de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4418639764237--C%C3%B3mo-ingresar-de-forma-segura-a-tu-cuenta-de-yotepresto-com
-Actualizado: 2026-11-24T01:58:45Z
+Actualizado: 2022-10-27T21:36:14Z
 
 Antes de ingresar a tu perfil de yotepresto.com, verifica lo siguiente:
 
@@ -1211,7 +1211,7 @@ Recuerda que nosotros no pedimos enganches ni anticipos y que sólo te contactam
 
 ### ¿Cómo puedo pagar mi préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412842091789--C%C3%B3mo-puedo-pagar-mi-pr%C3%A9stamo
-Actualizado: 2026-12-03T21:27:39Z
+Actualizado: 2022-10-11T23:33:50Z
 
 Para facilitarte la vida, te hacemos un cargo automático cada mes a tu cuenta bancaria. De esta forma no se te olvida tu fecha límite y evitas intereses moratorios o cuotas por pago tardío.
 
@@ -1229,7 +1229,7 @@ En caso de que no tengas fondos en tu cuenta el día de pago, puedes utilizar la
 
 ### No se hizo el cargo del pago de mi crédito
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412855784205-No-se-hizo-el-cargo-del-pago-de-mi-cr%C3%A9dito
-Actualizado: 2026-12-01T03:44:41Z
+Actualizado: 2026-09-17T15:55:42Z
 
 Revisa si el día de pago fue inhábil, de ser así, el cargo se realizará el siguiente día hábil. No te preocupes, tu crédito será reportado al corriente.
 
@@ -1244,7 +1244,7 @@ Si tienes más dudas, puedes contactarnos directamente al siguiente correo: [cob
 
 ### No funciona mi contraseña
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412842205837-No-funciona-mi-contrase%C3%B1a
-Actualizado: 2026-10-21T19:10:42Z
+Actualizado: 2022-10-27T21:36:57Z
 
 ¿Olvidaste tu contraseña o te aparece error? Debes ingresar a este enlace <https://yotepresto.com/password>[ ](https://mx1.yotepresto.com/password_recovery)y seguir los siguientes pasos:
 
@@ -1261,7 +1261,7 @@ Actualizado: 2026-10-21T19:10:42Z
 
 ### Mi cuenta está bloqueada
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412855998989-Mi-cuenta-est%C3%A1-bloqueada
-Actualizado: 2026-12-03T16:07:04Z
+Actualizado: 2026-09-17T15:55:42Z
 
 Tu cuenta se bloquea por inactividad o por registrar varios intentos fallidos de inicio de sesión. Para desbloquearla, por favor, envía la siguiente información al correo de [ayuda@yotepresto.com](mailto:ayuda@yotepresto.com) con el asunto "Desbloqueo de cuenta":
 
@@ -1276,7 +1276,7 @@ Tu cuenta se bloquea por inactividad o por registrar varios intentos fallidos de
 
 ### ¿Cómo puedo liquidar mi crédito?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412856100621--C%C3%B3mo-puedo-liquidar-mi-cr%C3%A9dito
-Actualizado: 2026-11-20T14:16:19Z
+Actualizado: 2022-11-30T19:35:40Z
 
 Si deseas liquidar tu crédito, deberás hacerlo, al menos, 15 días antes de tu siguiente fecha de pago para que podamos cancelar el cargo automático de ese mes a tu cuenta.
 
@@ -1302,7 +1302,7 @@ Para nosotros es muy importante ayudarte a mantener tu buen historial de crédit
 
 ### Ya liquidé y quiero renovar mi crédito
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412848455821-Ya-liquid%C3%A9-y-quiero-renovar-mi-cr%C3%A9dito
-Actualizado: 2026-11-10T02:25:42Z
+Actualizado: 2026-09-17T15:55:42Z
 
 ¡Felicidades! Para renovar tu crédito, por favor, entra a tu cuenta y realiza una nueva solicitud. Si fuiste puntual con tus pagos y tu perfil sigue siendo bueno, es posible que te otorguemos una mejor tasa, ¡inténtalo!
 
@@ -1311,7 +1311,7 @@ Actualizado: 2026-11-10T02:25:42Z
 
 ### ¿Puedo pedir más de un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412848472717--Puedo-pedir-m%C3%A1s-de-un-pr%C3%A9stamo
-Actualizado: 2026-10-25T14:48:49Z
+Actualizado: 2026-09-17T15:55:42Z
 
 Solamente puedes tener un préstamo activo o una solicitud con nosotros. Una vez que pagues tu préstamo, puedes solicitar otro.
 
@@ -1338,7 +1338,7 @@ No, por tu seguridad, los abonos o pagos a tu préstamo deben provenir de una cu
 
 ### ¿Puedo cancelar el contrato?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/21712751354637--Puedo-cancelar-el-contrato
-Actualizado: 2026-09-26T02:39:56Z
+Actualizado: 2026-09-17T14:12:32Z
 
 Sí, puedes solicitar vía correo electrónico la terminación del contrato de adhesión correspondiente hasta 30 días después de haberse emitido un aviso de modificación del contrato, en caso de que esto ocurra. Cabe señalar que dicho aviso te será informado. En estos términos, podrás solicitar la terminación del contrato sin responsabilidad alguna y bajo las condiciones originalmente pactadas, debiendo cubrir, de ser el caso, los adeudos que se generen hasta el término de la operación o del servicio sin que ello implique el cobro de alguna penalización.
 
@@ -1351,7 +1351,7 @@ Sí, puedes solicitar vía correo electrónico la terminación del contrato de a
 
 ### Código inválido con Google Authenticator
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/16360828863373-C%C3%B3digo-inv%C3%A1lido-con-Google-Authenticator
-Actualizado: 2026-10-18T17:46:39Z
+Actualizado: 2026-09-17T14:12:32Z
 
 Si intentas iniciar sesión con Google Authenticator y te aparece el mensaje de **“Código inválido”** , esto puede deberse a que el reloj de tu teléfono no se sincronizó correctamente con la hora oficial.
 
@@ -1369,7 +1369,7 @@ Para solucionar este inconveniente, te sugerimos realizar los siguientes pasos:
 
 ### Código inválido con token de la app
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/16360783385613-C%C3%B3digo-inv%C3%A1lido-con-token-de-la-app
-Actualizado: 2026-11-25T04:32:22Z
+Actualizado: 2026-09-17T14:12:33Z
 
 Si intentas iniciar sesión con el token de nuestra app y te aparece el mensaje de **“Código inválido”** , esto puede deberse a que el reloj de tu teléfono no se sincronizó correctamente con la hora oficial.
 
@@ -1392,7 +1392,7 @@ Para solucionar este inconveniente, te sugerimos realizar los siguientes pasos:
 
 ### ¿Qué son los estatus de mis cuentas agregadas?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/15687247388301--Qu%C3%A9-son-los-estatus-de-mis-cuentas-agregadas
-Actualizado: 2026-10-30T09:44:32Z
+Actualizado: 2023-08-24T17:32:20Z
 
 Por tu seguridad, validamos de manera automática que tus cuentas agregadas estén a tu nombre, de esta manera nos aseguramos de que sólo tú tengas acceso a tus recursos.
 
@@ -1415,7 +1415,7 @@ Por tu seguridad, validamos de manera automática que tus cuentas agregadas est�
 
 ### ¿Cómo restablecer tu segundo factor de autenticación (2FA)?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/7439735013133--C%C3%B3mo-restablecer-tu-segundo-factor-de-autenticaci%C3%B3n-2FA
-Actualizado: 2026-12-02T15:58:44Z
+Actualizado: 2026-09-17T15:55:04Z
 
 Sigue estos pasos para restablecer tu segundo factor de autenticación (2FA):
 
@@ -1436,7 +1436,7 @@ Sigue estos pasos para restablecer tu segundo factor de autenticación (2FA):
 
 ### Actualización de contratos, aviso de privacidad y términos y condiciones para inversionistas
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/6819431757581-Actualizaci%C3%B3n-de-contratos-aviso-de-privacidad-y-t%C3%A9rminos-y-condiciones-para-inversionistas
-Actualizado: 2026-08-18T01:16:42Z
+Actualizado: 2022-06-10T16:35:27Z
 
 El 11 de mayo de 2022 se publicó en el Diario Oficial de la Federación (DOF) el [**oficio**](https://www.dof.gob.mx/nota_detalle.php?codigo=5651693&fecha=11/05/2022#gsc.tab=0) mediante el cual la autoridad nos otorgó autorización para operar como una Institución de Financiamiento Colectivo (IFC).
 
@@ -1585,7 +1585,7 @@ Por tal motivo, así como para dar cumplimiento a los lineamientos establecidos 
 
 ### ¿Cómo ingresar de forma segura a tu cuenta de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4418795279117--C%C3%B3mo-ingresar-de-forma-segura-a-tu-cuenta-de-yotepresto-com
-Actualizado: 2026-11-16T05:19:12Z
+Actualizado: 2022-10-27T21:37:32Z
 
 Antes de ingresar a tu perfil de yotepresto.com, verifica lo siguiente:
 
@@ -1602,7 +1602,7 @@ Antes de ingresar a tu perfil de yotepresto.com, verifica lo siguiente:
 
 ### ¿Qué son los niveles transaccionales?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4413359483405--Qu%C3%A9-son-los-niveles-transaccionales
-Actualizado: 2026-11-26T15:29:58Z
+Actualizado: 2026-05-27T23:58:16Z
 
 Los niveles transaccionales son categorías que nos exige implementar la Comisión Nacional Bancaria y de Valores (CNBV) para clasificar a nuestros inversionistas y prevenir operaciones con recursos de procedencia ilícita.
 
@@ -1714,7 +1714,7 @@ Para acceder a este nivel, además de la información requerida en el nivel ante
 
 ### Guía básica para operar tu cuenta
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015334651-Gu%C3%ADa-b%C3%A1sica-para-operar-tu-cuenta
-Actualizado: 2026-12-02T03:51:28Z
+Actualizado: 2022-10-10T17:21:55Z
 
 **1\. ¿Cómo agregar fondos?**
 
@@ -1773,7 +1773,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### Mi Token: ¿para qué sirve y cómo activarlo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360055620852-Mi-Token-para-qu%C3%A9-sirve-y-c%C3%B3mo-activarlo
-Actualizado: 2026-12-03T13:34:35Z
+Actualizado: 2021-01-26T17:28:06Z
 
 Activa tu token para autorizar tus préstamos y transacciones más fácil y rápido, aquí te explicamos paso a paso cómo hacerlo:
 
@@ -1782,7 +1782,7 @@ Activa tu token para autorizar tus préstamos y transacciones más fácil y ráp
 
 ### Reglas de diversificación
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360052038472-Reglas-de-diversificaci%C3%B3n
-Actualizado: 2026-12-03T23:21:05Z
+Actualizado: 2026-05-29T17:36:19Z
 
 Por motivos regulatorios y para ayudarte a reducir el riesgo, debemos asegurarnos de que todos nuestros inversionistas diversifiquen sus préstamos de acuerdo a las siguientes reglas que nos marca la ley:
 
@@ -1817,7 +1817,7 @@ En ese caso, si utilizamos el ejemplo anterior (es decir, si tu capital pendient
 
 ### Tengo dificultades para cambiar mi contraseña
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360045839091-Tengo-dificultades-para-cambiar-mi-contrase%C3%B1a
-Actualizado: 2026-09-27T00:40:40Z
+Actualizado: 2020-07-03T20:29:36Z
 
 Si tienes dificultades para cambiar tu contraseña, esto puede deberse a diferentes razones. Aquí te decimos qué debes hacer en cada caso:
 
@@ -1904,7 +1904,7 @@ Si eres acreditado, puedes marcarnos o enviarnos un mensaje de WhatsApp al 33 19
 
 ### ¿Cómo se calculan los intereses que gano en yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360034600051--C%C3%B3mo-se-calculan-los-intereses-que-gano-en-yotepresto-com
-Actualizado: 2026-09-18T00:15:49Z
+Actualizado: 2019-09-30T15:05:51Z
 
 Aquí te lo explicamos paso a paso con un ejemplo:
 
@@ -1913,7 +1913,7 @@ Aquí te lo explicamos paso a paso con un ejemplo:
 
 ### Mejoramos nuestro apartado de estadísticas
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360030923172-Mejoramos-nuestro-apartado-de-estad%C3%ADsticas
-Actualizado: 2026-08-12T01:09:36Z
+Actualizado: 2019-07-25T16:45:36Z
 
 Cada día queremos darte un mejor servicio. Por eso, te compartimos que recientemente mejoramos el apartado de estadísticas que puedes consultar desde tu cuenta.
 
@@ -1932,7 +1932,7 @@ Sabemos que puedes tener dudas al respecto, por eso te recordamos que puedes mar
 
 ### ¿Qué significan los estatus de tus préstamos?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360025092811--Qu%C3%A9-significan-los-estatus-de-tus-pr%C3%A9stamos
-Actualizado: 2026-11-23T19:57:30Z
+Actualizado: 2019-03-08T23:06:12Z
 
 En tu cuenta puedes consultar el estatus de tus préstamos, aquí te explicamos qué significa cada uno de ellos:
 
@@ -1941,7 +1941,7 @@ En tu cuenta puedes consultar el estatus de tus préstamos, aquí te explicamos 
 
 ### ¿Cómo invertir en yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360016702111--C%C3%B3mo-invertir-en-yotepresto-com
-Actualizado: 2026-10-09T23:52:57Z
+Actualizado: 2018-10-03T22:11:51Z
 
 ¿Tienes dudas? Márcanos o envíanos un mensaje de WhatsApp al 33 2332 6306. O si lo prefieres escríbenos a [inversionistas@yotepresto.com](mailto:inversionistas@yotepresto.com).
 
@@ -1952,7 +1952,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### ¿Cómo agregar fondos a tu cuenta de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015282811--C%C3%B3mo-agregar-fondos-a-tu-cuenta-de-yotepresto-com
-Actualizado: 2026-11-14T01:48:44Z
+Actualizado: 2021-05-26T22:44:40Z
 
 ¿Tienes dudas? Márcanos o envíanos un mensaje de WhatsApp al 33 2332 6306. O si lo prefieres escríbenos a [inversionistas@yotepresto.com](mailto:inversionistas@yotepresto.com).
 
@@ -1963,7 +1963,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### ¿Cómo se calculan los intereses que gano en yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015196372--C%C3%B3mo-se-calculan-los-intereses-que-gano-en-yotepresto-com
-Actualizado: 2026-12-04T03:00:40Z
+Actualizado: 2021-05-26T22:44:37Z
 
 Los intereses que recibes cada mes por los préstamos que realizaste con nosotros se calculan sobre saldos pendientes de capital, es decir, sobre saldos insolutos.
 
@@ -1992,7 +1992,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### ¿Qué son y cómo se asignan las calificaciones de los acreditados?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015197732--Qu%C3%A9-son-y-c%C3%B3mo-se-asignan-las-calificaciones-de-los-acreditados
-Actualizado: 2026-11-20T03:49:51Z
+Actualizado: 2021-05-26T22:44:44Z
 
 Las calificaciones indican el nivel de riesgo de cada préstamo y se asignan en función del perfil e historial crediticio del solicitante.
 
@@ -2031,7 +2031,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### Programa de referidos para inversionistas
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015196212-Programa-de-referidos-para-inversionistas
-Actualizado: 2026-09-17T14:12:32Z
+Actualizado: 2023-09-01T17:18:42Z
 
 Ahora tienes más oportunidades de hacer crecer tu dinero, ¡aprovecha nuestro programa de referidos para inversionistas! ¿Qué tienes que hacer? Es muy sencillo, aquí te lo explicamos en tres pasos:
 
@@ -2128,7 +2128,7 @@ Si tienes alguna duda sobre nuestro programa de referidos o necesitas más infor
 
 ### ¿Puedo cancelar el contrato?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/21720458430989--Puedo-cancelar-el-contrato
-Actualizado: 2026-11-27T21:45:56Z
+Actualizado: 2026-09-17T14:12:32Z
 
 Sí, puedes solicitar vía correo electrónico la terminación del contrato de adhesión correspondiente hasta 30 días después de haberse emitido un aviso de modificación del contrato, en caso de que esto ocurra. Cabe señalar que dicho aviso te será informado. En estos términos, podrás solicitar la terminación del contrato sin responsabilidad alguna y bajo las condiciones originalmente pactadas, debiendo cubrir, de ser el caso, los adeudos que se generen hasta el término de la operación o del servicio sin que ello implique el cobro de alguna penalización.
 
@@ -2139,7 +2139,7 @@ Sí, puedes solicitar vía correo electrónico la terminación del contrato de a
 
 ### Colaboración con Gobierno de Zapopan
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360044691451-Colaboraci%C3%B3n-con-Gobierno-de-Zapopan
-Actualizado: 2026-09-02T22:26:55Z
+Actualizado: 2020-06-08T22:53:29Z
 
 Debido a la pandemia de COVID-19 y sus afectaciones en la economía, el Gobierno de Zapopan lanzó el programa de reactivación económica **¡Ánimo, Zapopan!** , que busca apoyar a personas y pequeños negocios del municipio.
 
@@ -2182,7 +2182,7 @@ En yotepresto.com nos sentimos honrados y orgullosos por la oportunidad de colab
 
 ### yotepresto.com protege a inversionistas con fondo
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015721311-yotepresto-com-protege-a-inversionistas-con-fondo
-Actualizado: 2026-11-22T15:45:56Z
+Actualizado: 2021-05-26T22:44:47Z
 
 Para ofrecer a su comunidad de inversionistas un mecanismo de seguridad adicional, yotepresto.com participa en el Fondo de Continuidad de la Asociación de Plataformas de Financiamiento Colectivo ([AFICO](http://www.afico.org/)).
 
@@ -2213,7 +2213,7 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### 10 razones por las que yotepresto.com es confiable
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015444271-10-razones-por-las-que-yotepresto-com-es-confiable
-Actualizado: 2026-11-24T18:18:30Z
+Actualizado: 2026-09-09T19:49:17Z
 
 Estamos seguros de que quieres saber si yotepresto.com es confiable, por eso aquí te presentamos 10 razones que lo demuestran:
 
@@ -2378,7 +2378,7 @@ Ahora ya sabes por qué yotepresto.com es confiable. ¿Necesitas más informaci�
 
 ### Estadísticas
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360017757071-Estad%C3%ADsticas
-Actualizado: 2026-08-12T01:09:37Z
+Actualizado: 2018-10-09T21:38:06Z
 
 Nos gusta ser transparentes en todo lo que hacemos, por eso, aquí puedes consultar diariamente la evolución de nuestra comunidad y la calidad de nuestra cartera:
 
@@ -2389,7 +2389,7 @@ Nos gusta ser transparentes en todo lo que hacemos, por eso, aquí puedes consul
 
 ### ¿Por qué invertir en yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015730031--Por-qu%C3%A9-invertir-en-yotepresto-com
-Actualizado: 2026-09-17T14:12:31Z
+Actualizado: 2026-09-09T19:50:42Z
 
 El p2p lending es una modalidad de crowdfunding que conecta directamente a personas que quieren un préstamo personal con personas o instituciones dispuestas a prestarles el dinero que necesitan, con una tasa de interés previamente acordada.
 
@@ -2490,7 +2490,7 @@ Actualmente, México se ubica en el séptimo lugar del mundo en el uso de los se
 
 ### ¿Qué son los estatus de mis cuentas agregadas?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/15687357118477--Qu%C3%A9-son-los-estatus-de-mis-cuentas-agregadas
-Actualizado: 2026-11-13T05:10:30Z
+Actualizado: 2023-08-24T17:31:40Z
 
 Por tu seguridad, validamos de manera automática que tus cuentas agregadas estén a tu nombre, de esta manera nos aseguramos de que sólo tú tengas acceso a tus recursos.
 
@@ -2513,7 +2513,7 @@ Por tu seguridad, validamos de manera automática que tus cuentas agregadas est�
 
 ### ¿Por qué se declinan las órdenes?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4403638341133--Por-qu%C3%A9-se-declinan-las-%C3%B3rdenes
-Actualizado: 2026-11-19T18:56:39Z
+Actualizado: 2026-09-17T15:56:09Z
 
 Las órdenes funcionan como una especie de fila en donde todos los inversionistas que le prestan a una solicitud se forman.
 
@@ -2552,7 +2552,7 @@ Además, si tu cuenta tiene un valor de 20 mil pesos o más, puedes activar nues
 
 ### ¿Qué son las órdenes y cómo funcionan?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360057737451--Qu%C3%A9-son-las-%C3%B3rdenes-y-c%C3%B3mo-funcionan
-Actualizado: 2026-12-03T22:14:05Z
+Actualizado: 2021-03-18T21:28:21Z
 
 Para ofrecerte una mejor experiencia, introducimos una mejora con la que podrás saber cuáles de tus órdenes de préstamos (o instrucciones de inversión) fueron procesadas, cuáles están en proceso y, de ser el caso, cuáles fueron declinadas en el día en curso.
 
@@ -2601,7 +2601,7 @@ Tus órdenes pueden aparecer con diferentes estatus, aquí te explicamos el sign
 
 ### ¿Cuánto tardan en reflejarse mis retiros?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360049032391--Cu%C3%A1nto-tardan-en-reflejarse-mis-retiros
-Actualizado: 2026-11-25T04:33:04Z
+Actualizado: 2020-09-01T17:37:05Z
 
 Si deseas hacer un retiro y que éste se vea reflejado el mismo día, por favor, asegúrate de hacerlo antes de las 12 de la tarde de un día hábil. De lo contrario, lo verás reflejado el siguiente día hábil por la tarde.
 
@@ -2612,7 +2612,7 @@ Si es la primera vez que realizas un retiro, éste puede tardar un poco más en 
 
 ### Si el acreditado no paga, ¿mi dinero está garantizado?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360016091691-Si-el-acreditado-no-paga-mi-dinero-est%C3%A1-garantizado
-Actualizado: 2026-12-02T04:55:48Z
+Actualizado: 2026-06-05T16:18:06Z
 
 Invertir dinero conlleva riesgos. En yotepresto.com no podemos garantizar la recuperación de los préstamos o sus intereses, por eso somos extremadamente cuidadosos en nuestro proceso de autorización de solicitudes. Actualmente tenemos un índice de pago puntual del 96.2% de la cartera, así que puedes estar seguro de que los préstamos que autorizamos son de personas que han demostrado ser responsables con sus finanzas.
 
@@ -2621,7 +2621,7 @@ Invertir dinero conlleva riesgos. En yotepresto.com no podemos garantizar la rec
 
 ### ¿Me cobran por retirar mi dinero?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872052--Me-cobran-por-retirar-mi-dinero
-Actualizado: 2026-12-02T02:35:31Z
+Actualizado: 2020-08-17T17:06:36Z
 
 Claro que no. El retiro de fondos de tu cuenta en yotepresto.com hacia tu cuenta bancaria no tiene ningún costo. 
 
@@ -2632,7 +2632,7 @@ Asegúrate de realizar la solicitud antes de las 12:00 del día. De lo contrario
 
 ### ¿Qué riesgos tengo al prestar mi dinero?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872132--Qu%C3%A9-riesgos-tengo-al-prestar-mi-dinero
-Actualizado: 2026-12-02T04:56:10Z
+Actualizado: 2021-05-26T22:43:36Z
 
 El riesgo es que el acreditado se retrase en sus pagos o que no pague su préstamo, lo que implicaría una pérdida para el inversionista, por eso es tan importante diversificar tu riesgo. Haz [clic aquí](https://yotepresto.com/manejo-de-riesgos) para saber cómo disminuir tus riesgos al invertir.
 
@@ -2641,7 +2641,7 @@ El riesgo es que el acreditado se retrase en sus pagos o que no pague su présta
 
 ### ¿Qué pasa si a quien le presté no ha pagado?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872352--Qu%C3%A9-pasa-si-a-quien-le-prest%C3%A9-no-ha-pagado
-Actualizado: 2026-11-25T13:14:20Z
+Actualizado: 2021-05-26T22:44:19Z
 
 En caso de que alguien se atrase en sus pagos, nosotros gestionaremos la cobranza de una manera profesional y ética. Contactaremos de inmediato al acreditado y trataremos por todos los medios posibles recuperar los pagos atrasados para poner al corriente la cuenta y así evitar pérdidas para el inversionista. Cuando un préstamo tenga más de 90 días vencido, reforzaremos la cobranza con el apoyo de despachos especializados.
 
@@ -2650,7 +2650,7 @@ En caso de que alguien se atrase en sus pagos, nosotros gestionaremos la cobranz
 
 ### ¿Qué pasa si el deudor fallece?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872432--Qu%C3%A9-pasa-si-el-deudor-fallece
-Actualizado: 2026-12-04T12:19:19Z
+Actualizado: 2022-08-03T17:33:19Z
 
 yotepresto tiene contratada una póliza de seguro deudor que cubre el 100 por ciento del saldo de capital adeudado por todos sus acreditados en caso de fallecimiento.
 
@@ -2665,7 +2665,7 @@ Los tiempos de respuesta y pago por parte de la aseguradora típicamente tardan 
 
 ### ¿Qué sigue una vez que termina el periodo de fondeo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360023025812--Qu%C3%A9-sigue-una-vez-que-termina-el-periodo-de-fondeo
-Actualizado: 2026-12-01T18:58:11Z
+Actualizado: 2019-02-12T18:05:25Z
 
 Después de que termina el periodo de fondeo, el préstamo pasará por dos estatus:
 
@@ -2686,7 +2686,7 @@ Por otra parte, el día que se completa el fondeo es el día que se establece co
 
 ### Si un acreditado fallece, ¿está cubierta la deuda?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360016092031-Si-un-acreditado-fallece-est%C3%A1-cubierta-la-deuda
-Actualizado: 2026-12-02T04:56:45Z
+Actualizado: 2026-09-17T15:56:09Z
 
 En el triste caso de que esto pasara, la deuda queda pagada por un seguro que nosotros tenemos contratado. Los familiares del fallecido deben acreditar los hechos con un acta de defunción oficial para que el seguro pague el capital insoluto (no los intereses). Este proceso puede tardar hasta 120 días hábiles.
 
@@ -2695,7 +2695,7 @@ En el triste caso de que esto pasara, la deuda queda pagada por un seguro que no
 
 ### ¿Qué comisiones me cobra yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872472--Qu%C3%A9-comisiones-me-cobra-yotepresto-com
-Actualizado: 2026-11-10T21:34:26Z
+Actualizado: 2026-09-17T15:56:09Z
 
 En yotepresto.com solamente te cobramos una comisión del 1% sobre los pagos que recibes de cada préstamo en el que hayas invertido. Así de fácil, así de transparente.   
   
@@ -2706,7 +2706,7 @@ Cuando un préstamo tenga más de 90 días vencido, reforzaremos la cobranza con
 
 ### ¿Cómo puedo revisar el rendimiento de mi dinero?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872452--C%C3%B3mo-puedo-revisar-el-rendimiento-de-mi-dinero
-Actualizado: 2026-12-01T18:06:18Z
+Actualizado: 2021-05-26T22:43:59Z
 
 Cada préstamo en el que decides invertir trae consigo una tasa de interés para el inversionista. La suma y combinación de todas tus inversiones resulta en una tasa de rendimiento ponderada. Ésta y más información puedes consultarla en tiempo real en la sección **"Mi cuenta"**.
 
@@ -2715,7 +2715,7 @@ Cada préstamo en el que decides invertir trae consigo una tasa de interés para
 
 ### ¿Debo pagar impuestos por lo que gano en yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872672--Debo-pagar-impuestos-por-lo-que-gano-en-yotepresto-com
-Actualizado: 2026-11-28T02:41:11Z
+Actualizado: 2026-05-11T23:40:23Z
 
 Sí. A partir del 1 de enero de 2026, yotepresto está obligado a realizar las retenciones correspondientes de ISR e IVA sobre los intereses que reciben los inversionistas, así como a emitirles las constancias de retención correspondientes. Esto, con base en lo establecido en la Ley de Ingresos de la Federación 2026.
 
@@ -2779,7 +2779,7 @@ Mensualmente, yotepresto enterará al SAT las retenciones realizadas a tu nombre
 
 ### ¿Está regulada la operación de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360016092071--Est%C3%A1-regulada-la-operaci%C3%B3n-de-yotepresto-com
-Actualizado: 2026-11-07T13:18:48Z
+Actualizado: 2022-05-16T17:13:17Z
 
 Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que somos una Institución de Financiamiento Colectivo (IFC) autorizada conforme a la Ley para Regular las Instituciones de Tecnología Financiera y supervisada por la Comisión Nacional Bancaria y de Valores (CNBV) y por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (Condusef). Número de autorización: [**P127/2021**](http://www.dof.gob.mx/nota_detalle.php?codigo=5651693&fecha=11/05/2022)
 
@@ -2788,7 +2788,7 @@ Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que som
 
 ### ¿Gano intereses con los recursos que no invierto en mi cuenta?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872552--Gano-intereses-con-los-recursos-que-no-invierto-en-mi-cuenta
-Actualizado: 2026-11-22T00:31:08Z
+Actualizado: 2021-05-26T22:43:52Z
 
 No, solamente recibirás intereses por el pago de las inversiones que realices, por eso es tan importante hacer un uso eficiente de tus recursos.
 
@@ -2797,7 +2797,7 @@ No, solamente recibirás intereses por el pago de las inversiones que realices, 
 
 ### Si todavía no decido en qué préstamos invertir, ¿dónde queda el dinero de mi cuenta de yotepresto.com?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872632-Si-todav%C3%ADa-no-decido-en-qu%C3%A9-pr%C3%A9stamos-invertir-d%C3%B3nde-queda-el-dinero-de-mi-cuenta-de-yotepresto-com
-Actualizado: 2026-11-07T13:19:18Z
+Actualizado: 2021-05-26T22:43:48Z
 
 El dinero está en tu cuenta personal en yotepresto.com. Estos recursos están disponibles para invertirlos o ser retirados sin costo en cualquier momento.
 
@@ -2806,7 +2806,7 @@ El dinero está en tu cuenta personal en yotepresto.com. Estos recursos están d
 
 ### ¿Qué filtros utilizan para publicar una solicitud? ¿Cómo escogen a los acreditados?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360016091751--Qu%C3%A9-filtros-utilizan-para-publicar-una-solicitud-C%C3%B3mo-escogen-a-los-acreditados
-Actualizado: 2026-12-02T04:57:46Z
+Actualizado: 2023-09-01T17:10:46Z
 
 Somos muy cuidadosos al momento de autorizar las solicitudes que recibimos. En yotepresto.com nos aseguramos de seleccionar cuidadosamente a quienes solicitan un préstamo en nuestra comunidad. Analizamos historial crediticio, ingresos comprobables, capacidad de pago, checamos referencias personales, etc. Para más información, haz clic [**aquí** ](https://www.yotepresto.com/tasas-comisiones)y selecciona la opción de **"Inversionistas"**.
 
@@ -2815,7 +2815,7 @@ Somos muy cuidadosos al momento de autorizar las solicitudes que recibimos. En y
 
 ### ¿Con cuánto puedo abrir mi cuenta?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015871872--Con-cu%C3%A1nto-puedo-abrir-mi-cuenta
-Actualizado: 2026-10-14T19:07:23Z
+Actualizado: 2023-09-01T17:11:11Z
 
 Puedes abrir tu cuenta con la cantidad que desees, la mayoría de los usuarios inicia con $10,000 para poder diversificar su inversión en 50 personas diferentes, prestándole $200 a cada una.
 
@@ -2824,7 +2824,7 @@ Puedes abrir tu cuenta con la cantidad que desees, la mayoría de los usuarios i
 
 ### ¿Cuánto es lo mínimo que puedo invertir?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015871852--Cu%C3%A1nto-es-lo-m%C3%ADnimo-que-puedo-invertir
-Actualizado: 2026-10-04T20:26:02Z
+Actualizado: 2023-09-01T17:11:52Z
 
 A cada acreditado puedes prestarle desde $200 pesos. Haz [**clic aquí** ](https://yotepresto.com/manejo-de-riesgos)para saber cómo disminuir el riesgo de tu inversión.
 
@@ -2833,7 +2833,7 @@ A cada acreditado puedes prestarle desde $200 pesos. Haz [**clic aquí** ](https
 
 ### ¿Puedo cancelar un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360016091831--Puedo-cancelar-un-pr%C3%A9stamo
-Actualizado: 2026-11-27T03:47:19Z
+Actualizado: 2021-05-26T22:43:55Z
 
 Una vez que has decidido invertir, tu aportación queda en firme. Sin embargo, en caso de que el préstamo no se complete o no se formalice por decisión del solicitante, liberaremos los recursos y volverán a estar disponibles para que los retires o los inviertas en otro préstamo.   
   
@@ -2844,7 +2844,7 @@ Cuando un préstamo se completa y enviamos los recursos al solicitante, podrás 
 
 ### ¿Puedo obtener los datos personales de alguien a quien le presté?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015872372--Puedo-obtener-los-datos-personales-de-alguien-a-quien-le-prest%C3%A9
-Actualizado: 2026-09-11T13:29:37Z
+Actualizado: 2021-05-26T22:44:10Z
 
 Absolutamente no. En yotepresto.com nunca revelaremos la identidad o datos personales como nombre, dirección, teléfonos o referencias de ningún miembro de nuestra comunidad. Nos tomamos muy en serio la privacidad de todos, tanto de inversionistas como de acreditados.
 
@@ -2853,7 +2853,7 @@ Absolutamente no. En yotepresto.com nunca revelaremos la identidad o datos perso
 
 ### Necesito información adicional sobre algún acreditado, ¿cómo la puedo obtener?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015871932-Necesito-informaci%C3%B3n-adicional-sobre-alg%C3%BAn-acreditado-c%C3%B3mo-la-puedo-obtener
-Actualizado: 2026-10-08T09:17:15Z
+Actualizado: 2021-05-26T22:44:22Z
 
 Si tienes dudas o requieres más información sobre un candidato, puedes hacerle preguntas directas a través de nuestra plataforma. Por seguridad nunca revelaremos datos personales de nadie, es responsabilidad de quien pregunta y de quien contesta la información que se comparte en el chat.
 
@@ -2862,7 +2862,7 @@ Si tienes dudas o requieres más información sobre un candidato, puedes hacerle
 
 ### ¿Cómo puedo empezar a invertir?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015871792--C%C3%B3mo-puedo-empezar-a-invertir
-Actualizado: 2026-12-01T15:15:38Z
+Actualizado: 2021-05-26T22:24:33Z
 
 Primero tienes que registrarte. Después deberás fondear tu cuenta con los recursos que quieras invertir. Una vez que lo hayas hecho, podrás decidir en qué préstamos deseas invertir.
 
@@ -2871,7 +2871,7 @@ Primero tienes que registrarte. Después deberás fondear tu cuenta con los recu
 
 ### ¿Cómo actualizo mi información?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360016091871--C%C3%B3mo-actualizo-mi-informaci%C3%B3n
-Actualizado: 2026-12-02T04:58:37Z
+Actualizado: 2019-12-23T17:14:24Z
 
 Envíanos un correo a [inversionistas@yotepresto.com](mailto:inversionistas@yotepresto.com) indicando qué datos deseas modificar. Asegúrate de adjuntar el o los documentos oficiales que contengan tus datos correctos o actualizados para poder realizar la modificación. 
 
@@ -2880,7 +2880,7 @@ Envíanos un correo a [inversionistas@yotepresto.com](mailto:inversionistas@yote
 
 ### ¿Puedo cancelar el contrato?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/21720461354637--Puedo-cancelar-el-contrato
-Actualizado: 2026-11-23T23:13:50Z
+Actualizado: 2026-09-17T14:12:32Z
 
 Sí, puedes solicitar vía correo electrónico la terminación del contrato de adhesión correspondiente hasta 30 días después de haberse emitido un aviso de modificación del contrato, en caso de que esto ocurra. Cabe señalar que dicho aviso te será informado. En estos términos, podrás solicitar la terminación del contrato sin responsabilidad alguna y bajo las condiciones originalmente pactadas, debiendo cubrir, de ser el caso, los adeudos que se generen hasta el término de la operación o del servicio sin que ello implique el cobro de alguna penalización.
 
