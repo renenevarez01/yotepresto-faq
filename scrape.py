@@ -1,4 +1,4 @@
-import re, requests, html2text
+import glob, os, re, unicodedata, requests, html2text
 
 API = "https://centrodeayuda.yotepresto.com/api/v2/help_center/es-419"
 
@@ -18,6 +18,11 @@ def fetch(path, key):
     return items
 
 
+def slug(text):
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
 categories = fetch("categories", "categories")
 sections = fetch("sections", "sections")
 articles = [a for a in fetch("articles", "articles") if not a.get("draft")]
@@ -26,9 +31,10 @@ articles = [a for a in fetch("articles", "articles") if not a.get("draft")]
 categories.sort(key=lambda c: c["position"])
 sections.sort(key=lambda s: s["position"])
 
-out = []
+# Un archivo por categoría: docs/<categoria>.md
+files = {}
 for c in categories:
-    out.append(f"# {c['name']}\n")
+    out = [f"# {c['name']}\n"]
     for s in (s for s in sections if s["category_id"] == c["id"]):
         out.append(f"## {s['name']}\n")
         arts = sorted(
@@ -43,6 +49,13 @@ for c in categories:
                 f"Actualizado: {a.get('edited_at') or a['updated_at']}\n\n"
                 f"{body}\n\n---\n"
             )
+    files[f"docs/{slug(c['name'])}.md"] = "\n".join(out)
 
-with open("docs/faq.md", "w", encoding="utf-8") as f:
-    f.write("\n".join(out))
+# Quita archivos .md viejos (p. ej. faq.md o categorías que ya no existen)
+for old in glob.glob("docs/*.md"):
+    if old.replace(os.sep, "/") not in files:
+        os.remove(old)
+
+for path, content in files.items():
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(content)
