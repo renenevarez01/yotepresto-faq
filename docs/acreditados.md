@@ -736,7 +736,7 @@ De ninguna manera. No existe penalización alguna por cancelar tu propuesta.
 
 ### Abonar a capital, adelantar pagos o liquidar anticipadamente: ¿qué te conviene?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46023836903693-Abonar-a-capital-adelantar-pagos-o-liquidar-anticipadamente-qu%C3%A9-te-conviene
-Actualizado: 2026-06-22T16:49:52Z
+Actualizado: 2026-12-22T23:07:58Z
 
 En yotepresto puedes abonar a capital, adelantar uno o varios pagos y liquidar anticipadamente. En todos los casos, sin penalización alguna.
 
@@ -966,7 +966,7 @@ Por tal motivo, así como para dar cumplimiento a los lineamientos establecidos 
 
 ### ¿Puedo abonar a capital en yotepresto?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46022163731213--Puedo-abonar-a-capital-en-yotepresto
-Actualizado: 2026-06-22T16:51:36Z
+Actualizado: 2026-12-22T23:07:07Z
 
 Sí, en yotepresto puedes abonar a capital sin penalización alguna.
 
@@ -1037,7 +1037,7 @@ Para que quede más claro, aquí detallamos con cuánta anticipación debes hace
 
 ### ¿Puedo adelantar pagos en yotepresto?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46023385726477--Puedo-adelantar-pagos-en-yotepresto
-Actualizado: 2026-09-17T14:12:31Z
+Actualizado: 2026-12-22T23:05:10Z
 
 Por supuesto que sí, en yotepresto puedes adelantar pagos sin ningún tipo de penalización.
 
@@ -1117,7 +1117,7 @@ Para que quede más claro, aquí detallamos con cuánta anticipación debes hace
 
 ### ¿Puedo liquidar anticipadamente mi crédito en yotepresto?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/46023559787149--Puedo-liquidar-anticipadamente-mi-cr%C3%A9dito-en-yotepresto
-Actualizado: 2026-05-20T21:10:32Z
+Actualizado: 2026-12-22T23:04:09Z
 
 Sí, en yotepresto puedes liquidar tu crédito de manera anticipada sin penalización alguna.
 
