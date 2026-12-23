@@ -21,38 +21,6 @@ Recuerda que nosotros no pedimos enganches ni anticipos y que sólo te contactam
 
 ---
 
-### ¿Cuáles son los requisitos para obtener un préstamo?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653121677--Cu%C3%A1les-son-los-requisitos-para-obtener-un-pr%C3%A9stamo
-Actualizado: 2026-09-17T15:55:11Z
-
-Tenemos tres requisitos indispensables:
-
-1\. Tener buen historial crediticio bancario. Sólo autorizamos a personas con buen historial validado en Buró de Crédito.
-
-‍  
-2\. Tener una cuenta de banco a tu nombre (chequera, de nómina, cuenta de ahorros) para depositarte tu crédito y hacer el cobro de tus pagos.  
-‍
-
-3\. Tener comprobantes de ingresos, pueden ser recibos de nómina o estados de cuenta bancarios. No aceptamos notas de venta ni facturas.
-
-
----
-
-### ¿Cuánto tardan en dar respuesta?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412653141901--Cu%C3%A1nto-tardan-en-dar-respuesta
-Actualizado: 2026-09-17T15:55:11Z
-
-Cuando completes tu solicitud, inmediatamente te diremos si tu crédito está preaprobado. De ser así, te pediremos que subas tu documentación.
-
-Una vez que hayas subido tu documentación, en 1 día hábil te enviaremos una propuesta de crédito con la tasa, plazo y pago mensual de tu préstamo.
-
-Si estás de acuerdo con las condiciones que te ofrecemos, publicaremos tu solicitud para que sea fondeada por la comunidad de inversionistas.
-
-El periodo de fondeo puede tomar de 1 a 25 días; sin embargo, las solicitudes suelen ser fondeadas en minutos.
-
-
----
-
 ### ¿Los inversionistas pueden consultar mis datos personales?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660071053--Los-inversionistas-pueden-consultar-mis-datos-personales
 Actualizado: 2026-09-17T15:55:11Z
@@ -67,15 +35,6 @@ Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660088461--C
 Actualizado: 2025-08-08T18:21:02Z
 
 Puedes solicitar de $10,000 a $425,000 pesos. El monto aprobado dependerá de tu capacidad de pago mensual y el plazo que elijas.
-
-
----
-
-### ¿Cómo puedo verificar el estatus de mi solicitud?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645152781--C%C3%B3mo-puedo-verificar-el-estatus-de-mi-solicitud
-Actualizado: 2026-09-17T15:55:17Z
-
-Dentro de la sección “Mis trámites” te indicaremos el progreso de tu solicitud, en qué estado se encuentra y lo que hace falta para finalizarla.
 
 
 ---
@@ -234,29 +193,6 @@ Si llegas a tener un problema para pagar, contáctanos para buscar una solución
 
 ---
 
-### ¿Cómo firmo el pagaré y los contratos?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412645481997--C%C3%B3mo-firmo-el-pagar%C3%A9-y-los-contratos
-Actualizado: 2026-09-17T15:55:41Z
-
-Cuando concluya el fondeo de tu préstamo, te compartiremos en tu perfil los formatos que deberás firmar digitalmente con tu usuario y contraseña para formalizar el crédito. Una vez que lo hagas, te enviaremos los recursos a tu cuenta bancaria.
-
-‍
-
-Los documentos que firmarás son:
-
-‍
-
-1\. Contrato de crédito.  
-‍
-
-2\. Pagaré.  
-‍
-
-3\. Autorización para domiciliar tu pagos.
-
-
----
-
 ### Soy empleado de gobierno, ¿me pueden prestar?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412660461581-Soy-empleado-de-gobierno-me-pueden-prestar
 Actualizado: 2026-09-17T15:55:41Z
@@ -319,17 +255,17 @@ Sí, puedes solicitar vía correo electrónico la terminación del contrato de a
 
 ### ¿Cuáles son los requisitos para obtener un préstamo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412551642765--Cu%C3%A1les-son-los-requisitos-para-obtener-un-pr%C3%A9stamo
-Actualizado: 2026-09-17T15:55:04Z
+Actualizado: 2026-12-23T18:41:43Z
 
 Tenemos tres requisitos indispensables:
 
-1\. Tener buen historial crediticio bancario. Sólo autorizamos a personas con buen historial validado en Buró de Crédito.
+1\. Tener buen historial crediticio bancario (por lo menos, de dos años). Sólo autorizamos a personas con buen historial validado en Buró de Crédito.
 
-‍  
-2\. Tener una cuenta de banco a tu nombre (chequera, de nómina, cuenta de ahorros) para depositarte tu crédito y hacer el cobro de tus pagos.  
+2\. Tener una cuenta de banco a tu nombre (chequera, de nómina o cuenta de ahorros) para depositarte tu crédito y hacer el cobro de tus pagos. La cuenta debe ser de un banco mexicano.
+
 ‍
 
-3\. Tener comprobantes de ingresos, pueden ser recibos de nómina o estados de cuenta bancarios. No aceptamos notas de venta ni facturas.
+3\. Tener comprobantes de ingresos, pueden ser recibos de nómina o estados de cuenta bancarios (emitidos en México). No aceptamos notas de venta ni facturas.
 
 
 ---
@@ -354,28 +290,18 @@ Por el momento no. Desafortunadamente muchos empleados de gobierno tienen adeudo
 
 ### No tengo comprobantes de ingresos, ¿qué puedo hacer?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412720338573-No-tengo-comprobantes-de-ingresos-qu%C3%A9-puedo-hacer
-Actualizado: 2026-09-17T15:55:41Z
+Actualizado: 2026-12-23T18:42:16Z
 
-Puedes subir tu estado de cuenta para validar tus ingresos, junto con tu comprobante de actividad fiscal.
+Puedes subir tu estado de cuenta para validar tus ingresos, junto con tu comprobante de actividad fiscal. Si no cuentas con recibos de nómina timbrados o estados de cuenta, no es posible continuar con el trámite de tu préstamo.
 
 
 ---
 
-### Tengo un negocio o trabajo independiente
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412735943181-Tengo-un-negocio-o-trabajo-independiente
-Actualizado: 2026-09-17T15:55:41Z
+### Si tengo negocio propio o trabajo de forma independiente, ¿cómo puedo comprobar mis ingresos?
+Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412735943181-Si-tengo-negocio-propio-o-trabajo-de-forma-independiente-c%C3%B3mo-puedo-comprobar-mis-ingresos
+Actualizado: 2026-12-23T18:42:55Z
 
-Si tienes un negocio o trabajas de manera independiente, necesitaremos un comprobante de tu actividad, que puede ser cualquiera de los siguientes:
-
-1\. Constancia de situación fiscal.
-
-2\. Licencia o permiso de operación.
-
-3\. Acta constitutiva.
-
-4\. Alta en Hacienda.
-
-Si no tienes ninguno de estos documentos o el negocio es informal, no será posible continuar con el trámite.
+Si tienes un negocio o trabajas de manera independiente, solamente puedes comprobar ingresos con estados de cuenta bancarios. Si no cuentas con ellos o el negocio es informal, no será posible continuar con el trámite.
 
 
 ---
@@ -421,9 +347,9 @@ Existen comisiones para los acreditados que no pagan a tiempo sus cuotas. Para c
 
 ---
 
-### ¿Cuánto tardan en dar respuesta?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412552077965--Cu%C3%A1nto-tardan-en-dar-respuesta
-Actualizado: 2026-09-17T15:55:04Z
+### ¿Cuánto tarda el proceso de solicitud de crédito?
+Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412552077965--Cu%C3%A1nto-tarda-el-proceso-de-solicitud-de-cr%C3%A9dito
+Actualizado: 2026-12-23T19:51:26Z
 
 Cuando completes tu solicitud, inmediatamente te diremos si tu crédito está preaprobado. De ser así, te pediremos que subas tu documentación.
 
@@ -431,7 +357,7 @@ Una vez que hayas subido tu documentación, en 1 día hábil te enviaremos una p
 
 Si estás de acuerdo con las condiciones que te ofrecemos, publicaremos tu solicitud para que sea fondeada por la comunidad de inversionistas.
 
-El periodo de fondeo puede tomar de 1 a 25 días; sin embargo, las solicitudes suelen ser fondeadas en minutos.
+El periodo de fondeo puede tomar de 1 a 25 días (normalmente, se fondean antes de los 25 días).
 
 
 ---
@@ -485,9 +411,10 @@ No, la cantidad que pagarás cada mes se establece en el contrato de crédito qu
 
 ### ¿Cómo se calcula mi tasa?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412577833101--C%C3%B3mo-se-calcula-mi-tasa
-Actualizado: 2026-09-17T15:55:05Z
+Actualizado: 2026-12-23T21:44:20Z
 
-Para autorizar tu solicitud y asignarte una calificación, realizamos un análisis muy completo de tu perfil, sobre todo en los siguientes puntos:  
+Las tasas de interés van desde 8.9% hasta 38.9% anual. La que te otorgamos depende de la evaluación que realiza nuestra Área de Crédito, un proceso en el que analizamos tu documentación y más de 60 variables. Algunas de ellas son las siguientes:
+
 ‍
 
 1\. Tu Score de Buró de Crédito (BC Score).  
@@ -562,13 +489,13 @@ Como usuario de yotepresto.com puedes tener la tranquilidad y certeza de que som
 
 ### ¿En qué consiste el periodo de fondeo?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412578469645--En-qu%C3%A9-consiste-el-periodo-de-fondeo
-Actualizado: 2026-09-17T15:55:10Z
+Actualizado: 2026-12-23T21:57:13Z
 
 Una vez que aceptes las condiciones de tu crédito, comenzará la etapa de fondeo. En ese momento, los inversionistas podrán observar tu perfil crediticio (sin datos personales), así como el plazo y la tasa de tu préstamo.
 
-Tu solicitud puede ser fondeada por uno o varios inversionistas en un periodo de 1 a 25 días; sin embargo, la mayoría de las solicitudes se fondean en cuestión de minutos.
+Tu solicitud puede ser fondeada por uno o varios inversionistas en un periodo de 1 a 25 días (normalmente se fondean antes de los 25 días).
 
-En caso de llegar a los 25 días y no se complete el fondeo, podrás aceptar el monto alcanzado o cancelar tu préstamo.
+En caso de que termine el periodo de fondeo y no se complete el monto solicitado, podrás aceptar la cantidad alcanzada o cancelar tu préstamo.
 
 
 ---
@@ -588,21 +515,6 @@ Una vez tu crédito esté preaprobado, vas a necesitar los siguientes documentos
 3\. Comprobante de ingresos (recibos de nómina o estado de cuenta).
 
 4\. Comprobante de actividad (alta fiscal o constancia de situación fiscal).
-
-
----
-
-### ¿Cómo subo mis documentos?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412837926285--C%C3%B3mo-subo-mis-documentos
-Actualizado: 2026-09-17T15:55:42Z
-
-Para subir tus documentos, sigue estos pasos:
-
-1\. Desde una computadora o laptop, entra a tu cuenta.
-
-2\. Sube tus documentos siguiendo las indicaciones que te compartiremos. Recuerda que tus comprobantes de ingresos pueden ser estados de cuenta bancarios o recibos de nómina.
-
-3\. Captura los 18 dígitos de tu cuenta CLABE y haz clic en "Guardar y continuar".
 
 
 ---
@@ -651,33 +563,33 @@ Generalmente, los principales motivos de rechazo son los siguientes:
 
 ---
 
-### Tengo un cupón
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412845048461-Tengo-un-cup%C3%B3n
-Actualizado: 2026-09-17T15:55:42Z
+### ¿Dónde capturo mi cupón?
+Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412845048461--D%C3%B3nde-capturo-mi-cup%C3%B3n
+Actualizado: 2026-12-23T16:16:20Z
 
-En el proceso de registro, hay un apartado que dice "CUPÓN", ahí deberás registrarlo para que sea tomado en cuenta.
+Durante el proceso de tu solicitud aparecerá un campo en donde podrás registrar tu cupón. Una vez enviada la solicitud, ya no podras capturarlo.
 
 
 ---
 
 ### No puedo subir mis documentos
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412845226381-No-puedo-subir-mis-documentos
-Actualizado: 2026-09-17T15:55:42Z
+Actualizado: 2026-12-23T22:04:58Z
 
 Tu documentación tendrá que ser escaneada o foto, de preferencia, en formato PDF y cada archivo debe ser menor a 5 MB.
+
+Si el formato y el tamaño del archivo son correctos o tienes otro tipo de problema para cargar tus documentos, contáctanos al correo de ayuda@yotepresto.com
 
 
 ---
 
 ### Acepté la propuesta de crédito, ¿qué sigue?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412838677133-Acept%C3%A9-la-propuesta-de-cr%C3%A9dito-qu%C3%A9-sigue
-Actualizado: 2026-09-17T15:55:42Z
+Actualizado: 2026-12-23T16:22:00Z
 
 Una vez que aceptes las condiciones de tu crédito, comenzará la etapa de fondeo. En ese momento, los inversionistas podrán observar tu perfil crediticio (sin datos personales), así como el plazo y la tasa de tu préstamo.
 
-Tu solicitud puede ser fondeada por uno o varios inversionistas en un periodo de 1 a 25 días; sin embargo, la mayoría de las solicitudes se fondean en cuestión de minutos.
-
-En caso de llegar a los 25 días y no se complete el fondeo, podrás aceptar el monto alcanzado o cancelar tu préstamo.
+Tu solicitud puede ser fondeada por uno o varios inversionistas en un periodo de 1 a 25 días. En caso de llegar a los 25 días y no se complete el fondeo, podrás aceptar el monto alcanzado o cancelar tu préstamo.
 
 
 ---
@@ -693,9 +605,9 @@ En caso de que tu préstamo no sea fondeado en su totalidad, podrás acceder a l
 
 ### ¿Cómo firmo el pagaré y los contratos?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412838739213--C%C3%B3mo-firmo-el-pagar%C3%A9-y-los-contratos
-Actualizado: 2026-09-17T15:55:42Z
+Actualizado: 2026-12-23T16:20:08Z
 
-Cuando concluya el fondeo de tu préstamo, te compartiremos en tu perfil los formatos que deberás firmar digitalmente con tu usuario y contraseña para formalizar el crédito. Una vez que lo hagas, te enviaremos los recursos a tu cuenta bancaria.
+Cuando concluya el fondeo de tu préstamo, te compartiremos en tu perfil los formatos que deberás firmar digitalmente con tu usuario y contraseña para formalizar el crédito.
 
 ‍
 
@@ -716,9 +628,9 @@ Los documentos que firmarás son:
 
 ### ¿Cómo puedo verificar el estatus de mi solicitud?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412838761229--C%C3%B3mo-puedo-verificar-el-estatus-de-mi-solicitud
-Actualizado: 2026-09-17T15:55:42Z
+Actualizado: 2026-12-23T16:24:47Z
 
-Dentro de la sección “Mis trámites” te indicaremos el progreso de tu solicitud, en qué estado se encuentra y lo que hace falta para finalizarla.
+Dentro de tu perfil de yotepresto encontrarás en qué estatus se encuentra tu solicitud y lo que hace falta para finalizarla.
 
 
 ---
@@ -843,123 +755,6 @@ No, el monto a pagar en las mensualidades subsecuentes no cambia.
 Tu crédito se amortiza sobre saldos insolutos con mensualidades fijas (capital + intereses) **definidas desde el inicio.** Puedes consultar los montos en tu tabla de amortización.
 
 Al abonar a capital, se acorta el plazo del crédito, eliminando las últimas mensualidades y sus intereses correspondientes.
-
-
----
-
-### Actualización de contratos, aviso de privacidad y términos y condiciones para acreditados
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/6819382976013-Actualizaci%C3%B3n-de-contratos-aviso-de-privacidad-y-t%C3%A9rminos-y-condiciones-para-acreditados
-Actualizado: 2022-06-10T16:33:30Z
-
-El 11 de mayo de 2022 se publicó en el Diario Oficial de la Federación (DOF) el [**oficio**](https://www.dof.gob.mx/nota_detalle.php?codigo=5651693&fecha=11/05/2022#gsc.tab=0) mediante el cual la autoridad nos otorgó autorización para operar como una Institución de Financiamiento Colectivo (IFC).
-
-Por tal motivo, así como para dar cumplimiento a los lineamientos establecidos por la ley, hemos actualizado los contratos que celebramos con nuestros acreditados, así como nuestro aviso de privacidad y nuestros términos y condiciones. A continuación detallamos las modificaciones realizadas en cada uno de ellos:
-
-**Aviso de privacidad**
-
-  * Se detallan los medios a través de los cuales se recopilan los datos personales.
-
-
-
-  * Se detallan las distintas categorías de datos personales que recabamos.
-
-
-
-  * Se detallan las finalidades por las cuales recabamos los datos personales.
-
-
-
-  * Se establece que se podrán hacer transferencias de datos nacionales con el consentimiento del titular.
-
-
-
-  * Se establece un nuevo proceso para la exclusión de tus datos para fines mercadotécnicos, publicitarios y de prospección comercial.
-
-
-
-  * Se definen qué son las cookies, web beacons y kits de desarrollo de software.
-
-
-
-**Términos y condiciones**
-
-  * Ahora son las disposiciones de la CONDUSEF y la Ley para Regular las Instituciones de Tecnología Financiera las que nos competen.
-
-
-
-  * La actividad de Yotepresto es la de una Institución de Financiamiento Colectivo (IFC).
-
-
-
-  * Yotepresto se reserva el derecho a negar, restringir o condicionar al usuario el acceso al portal y/o plataforma, total o parcialmente.
-
-
-
-  * Yotepresto garantiza la disponibilidad y continuidad de los servicios.
-
-
-
-  * Yotepresto se reserva el derecho de bloquear el acceso o remover en forma parcial o total, toda información, comunicación o material que a su exclusivo juicio pueda resultar: (i) abusivo, difamatorio, obsceno, ofensivo (ii) fraudulento, artificioso o engañoso, (iii) violatorio de derechos de autor, marcas, confidencialidad, secretos industriales o cualquier derecho de propiedad intelectual de un tercero, o (iv) de cualquier forma contravenga lo establecido en estos términos y condiciones o algún ordenamiento jurídico.
-
-
-
-  * La plataforma será utilizada únicamente para cumplir con la actividad de Yotepresto.
-
-
-
-  * El usuario autoriza a Yotepresto a hacer cualquier pregunta y/o investigación con la finalidad de autentificar la identidad del Usuario.
-
-
-
-  * Es responsabilidad del usuario implementar medidas correspondientes para evitar ser víctima de cualquier delito como smishing, phishing, pharming, etcétera.
-
-
-
-  * Yotepresto tendrá que dar aviso a la CONDUSEF y a la Comisión Nacional Bancaria y de Valores (CNBV) de cualquier falla en la plataforma o contingencias operativas.
-
-
-
-  * Se advierte al usuario que ni gobierno federal ni las entidades de la administración pública paraestatal se responsabilizan o garantizan los recursos de los usuarios.
-
-
-
-**Contrato de préstamo mercantil**
-
-  * Se advierte que ni el gobierno federal ni las entidades de la administración pública paraestatal se responsabilizan o garantizan los recursos.
-
-
-
-  * Se enumeran los derechos y obligaciones de las partes.
-
-
-
-  * Se agrega el método de cálculo a las comisiones cobradas.
-
-
-
-  * Los pagos en efectivo estarán limitados y se deberá crear una referencia desde la plataforma.
-
-
-
-  * El solicitante autoriza que se le hagan las domiciliaciones a amortizaciones vencidas y recargos.
-
-
-
-  * Cláusulas relacionadas al periodo de gracia y causas de terminación anticipada y causales de vencimiento anticipado.
-
-
-
-  * Para modificar el contrato deberá mediar un aviso con 30 días naturales de anticipación a través de la plataforma o medios de comunicación oficiales.
-
-
-
-  * Estado de cuenta disponible desde la plataforma.
-
-
-
-  * Medio oficial de contacto y disposición de la UNE.
-
-
 
 
 ---
@@ -1227,17 +1022,19 @@ En caso de que no tengas fondos en tu cuenta el día de pago, puedes utilizar la
 
 ---
 
-### No se hizo el cargo del pago de mi crédito
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412855784205-No-se-hizo-el-cargo-del-pago-de-mi-cr%C3%A9dito
-Actualizado: 2026-09-17T15:55:42Z
+### No se realizó la domiciliación, ¿que debo hacer?
+Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412855784205-No-se-realiz%C3%B3-la-domiciliaci%C3%B3n-que-debo-hacer
+Actualizado: 2026-12-23T16:30:36Z
 
-Revisa si el día de pago fue inhábil, de ser así, el cargo se realizará el siguiente día hábil. No te preocupes, tu crédito será reportado al corriente.
+Si no se realizó la domiciliación de tu pago, pudo haber sido por alguna de estas razones:
 
-Si el cargo no se realizó y era día hábil, revisa si cuentas con los fondos suficientes para cubrir tu mensualidad. En ocasiones, por 1 centavo no se logra el cargo.
+1\. Tu cuenta no tenía fondos suficientes para cubrir tu pago completo 
 
-Si tu cuenta es BBVA, el banco realizará 3 intentos posteriores a tu fecha de pago, por lo que te pedimos mantener el saldo disponible. En ocasiones, el cargo se hace hasta el tercer intento. Tu crédito será reportado al corriente.
+2\. Tu fecha de pago cayó en día inhábil.
 
-Si tienes más dudas, puedes contactarnos directamente al siguiente correo: [cobranza@yotepresto.com](mailto:cobranza@yotepresto.com) con el asunto "No se hizo el cargo del pago de mi crédito".
+¿Qué debes hacer? Si tu pago cayó en día inhábil, sólo debes mantener fondos suficientes en tu cuenta para cubrir la mensualidad completa y la domiciliación se realizará el próximo día hábil en el transcurso del día hasta antes de las 12 pm. 
+
+Si no contabas con fondos suficientes y tu cuenta es BBVA, se realizarán hasta tres intentos posteriores a tu fecha de pago, mantén fondos suficientes para cubrir tu mensualidad. Si tu cuenta es diferente a BBVA, entra a tu perfil en la sección de **"Pagos",** selecciona la opción **"Ponerme al corriente"** y sigue las instrucciones para realizar tu pago.
 
 
 ---
@@ -1261,50 +1058,31 @@ Actualizado: 2022-10-27T21:36:57Z
 
 ### Mi cuenta está bloqueada
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412855998989-Mi-cuenta-est%C3%A1-bloqueada
-Actualizado: 2026-09-17T15:55:42Z
+Actualizado: 2026-12-23T18:36:16Z
 
-Tu cuenta se bloquea por inactividad o por registrar varios intentos fallidos de inicio de sesión. Para desbloquearla, por favor, envía la siguiente información al correo de [ayuda@yotepresto.com](mailto:ayuda@yotepresto.com) con el asunto "Desbloqueo de cuenta":
-
-1\. Nombre completo.
-
-2\. Correo con el que te diste de alta.
-
-3\. Tu número de teléfono.
-
-
----
-
-### ¿Cómo puedo liquidar mi crédito?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412856100621--C%C3%B3mo-puedo-liquidar-mi-cr%C3%A9dito
-Actualizado: 2022-11-30T19:35:40Z
-
-Si deseas liquidar tu crédito, deberás hacerlo, al menos, 15 días antes de tu siguiente fecha de pago para que podamos cancelar el cargo automático de ese mes a tu cuenta.
-
-Para saber cuál es la cantidad que falta por pagar, ingresa a tu cuenta y ve a la sección de "Mi préstamo", ahí encontrarás el "Saldo para liquidar tu préstamo". Este saldo se actualiza diariamente, por lo que debes consultarlo el día que tengas programado hacer el pago para evitar diferencias en el saldo.
-
-Si tienes dudas o tuviste prórroga o periodo de gracia, mándanos un correo a [ayuda@yotepresto.com](mailto:ayuda@yotepresto.com)
+Si tu cuenta fue bloqueada, recibiras un mail al correo de tu cuenta con las instrucciones para desbloquearla.
 
 
 ---
 
 ### Me atrasé un poco, ¿qué puedo hacer?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412848402317-Me-atras%C3%A9-un-poco-qu%C3%A9-puedo-hacer
-Actualizado: 2026-09-17T15:55:42Z
+Actualizado: 2026-12-23T22:10:58Z
 
-Para nosotros es muy importante ayudarte a mantener tu buen historial de crédito, por lo que si tuviste un atraso y necesitas orientación o ayuda, por favor, mándanos un correo a [cobranza@yotepresto.com](mailto:cobranza@yotepresto.com) con la siguiente información:
+Entra a tu perfil y haz clic en la sección de **"Pagos"**. Después, selecciona la opción de **"Ponerme al corriente"** y sigue las instrucciones.
 
-1\. Nombre completo.
-
-2\. Correo electrónico.
+Si no puedes ponerte al corriente con tus pagos, es importante que nos mandes un correo a [cobranza@yotepresto.com](mailto:cobranza@yotepresto.com) para buscar una solución lo antes posible.
 
 
 ---
 
 ### Ya liquidé y quiero renovar mi crédito
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412848455821-Ya-liquid%C3%A9-y-quiero-renovar-mi-cr%C3%A9dito
-Actualizado: 2026-09-17T15:55:42Z
+Actualizado: 2026-12-23T22:13:44Z
 
 ¡Felicidades! Para renovar tu crédito, por favor, entra a tu cuenta y realiza una nueva solicitud. Si fuiste puntual con tus pagos y tu perfil sigue siendo bueno, es posible que te otorguemos una mejor tasa, ¡inténtalo!
+
+Importante: haber tenido un crédito anteriormente con nosotros no garantiza que tu nueva solicitud será aprobada.
 
 
 ---
