@@ -349,11 +349,11 @@ Existen comisiones para los acreditados que no pagan a tiempo sus cuotas. Para c
 
 ### ¿Cuánto tarda el proceso de solicitud de crédito?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412552077965--Cu%C3%A1nto-tarda-el-proceso-de-solicitud-de-cr%C3%A9dito
-Actualizado: 2026-12-23T19:51:26Z
+Actualizado: 2026-12-23T23:23:40Z
 
 Cuando completes tu solicitud, inmediatamente te diremos si tu crédito está preaprobado. De ser así, te pediremos que subas tu documentación.
 
-Una vez que hayas subido tu documentación, en 1 día hábil te enviaremos una propuesta de crédito con la tasa, plazo y pago mensual de tu préstamo.
+Una vez que hayas subido tu documentación, entre 1 y 3 días hábiles te enviaremos una propuesta de crédito con la tasa, plazo y pago mensual de tu préstamo.
 
 Si estás de acuerdo con las condiciones que te ofrecemos, publicaremos tu solicitud para que sea fondeada por la comunidad de inversionistas.
 
