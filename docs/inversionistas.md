@@ -20,6 +20,51 @@ Para solucionar este inconveniente, te sugerimos realizar los siguientes pasos:
 
 ---
 
+### ¿Qué es Autoinvest?
+Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/51424404153357--Qu%C3%A9-es-Autoinvest
+Actualizado: 2026-12-24T19:10:05Z
+
+Es una funcionalidad que te permite prestar tu dinero disponible de forma automática, según la estrategia y el monto que elijas.
+
+#### **¿Qué necesitas para activar Autoinvest?**
+
+Tu cuenta verificada, tu contrato firmado y saldo disponible. No hay un valor mínimo de cuenta. Puedes activarlo en la web o en la App.
+
+#### **¿Puedo elegir en qué préstamos me interesa invertir de forma automática?**
+
+Sí, con Autoinvest puedes elegir tus propios criterios: calificación del acreditado, destino del préstamo y el monto.
+
+#### **¿Cómo funciona Autoinvest?**
+
+  1. Se publica una solicitud que cumple tus criterios.  
+
+  2. Autoinvest sigue una fila, ordenada por la fecha en que cada persona lo activó o reactivó.  
+
+  3. Cuando llega tu turno, presta tu monto y te avisa.  
+
+  4. Después pasas al final de la fila.
+
+
+
+#### **¿Puedo cambiar, pausar o revocar Autoinvest?**
+
+Sí, puedes hacerlo cuando quieras usando tu contraseña. Los préstamos que ya hiciste siguen su curso.
+
+#### **Tengo activo Autoinvest, pero no está invirtiendo mi dinero**
+
+Esto puede ocurrir por varias razones:
+
+  * Tu saldo no alcanza para el monto que elegiste.
+  * No hay solicitudes con tus criterios.
+  * Aún no llega tu turno.
+  * Llegaste a tu límite de diversificación, que evita concentrar mucho dinero en un solo préstamo.
+  * Autoinvest está pausado o tu cuenta está bloqueada.
+
+
+
+
+---
+
 ### Código inválido con token de la app
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/16360783385613-C%C3%B3digo-inv%C3%A1lido-con-token-de-la-app
 Actualizado: 2026-12-23T18:40:56Z
@@ -31,9 +76,9 @@ Si el problema persiste, te recomendamos utilizar **WhatsApp**.
 
 ---
 
-### ¿Qué son los estatus de mis cuentas agregadas?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/15687247388301--Qu%C3%A9-son-los-estatus-de-mis-cuentas-agregadas
-Actualizado: 2023-08-24T17:32:20Z
+### ¿Qué significan los estatus de mi cuenta de retiros?
+Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/15687247388301--Qu%C3%A9-significan-los-estatus-de-mi-cuenta-de-retiros
+Actualizado: 2026-12-24T17:11:30Z
 
 Por tu seguridad, validamos de manera automática que tus cuentas agregadas estén a tu nombre, de esta manera nos aseguramos de que sólo tú tengas acceso a tus recursos.
 
@@ -523,95 +568,81 @@ Te recordamos que nuestro horario de atención es de lunes a viernes, de las 9:0
 
 ### Programa de referidos para inversionistas
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/360015196212-Programa-de-referidos-para-inversionistas
-Actualizado: 2023-09-01T17:18:42Z
+Actualizado: 2026-12-24T18:27:00Z
 
-Ahora tienes más oportunidades de hacer crecer tu dinero, ¡aprovecha nuestro programa de referidos para inversionistas! ¿Qué tienes que hacer? Es muy sencillo, aquí te lo explicamos en tres pasos:
+Nuestro programa de referidos te permite invitar a nuevos usuarios mediante un código de referencia y recibir una bonificación cuando cumplen los requisitos de la promoción vigente. La bonificación se deposita en tu cuenta cuando tu referido cumple las condiciones del programa. Puedes referir acreditados e inversionistas.
 
-**Paso 1**
+‍
 
-Comparte tu código de referencia, es tu nombre de usuario y lo puedes encontrar al iniciar sesión en tu cuenta de yotepresto.com, en la parte superior derecha.
+#### **¿Dónde encuentro mi código de referencia de yotepresto?**
 
-**Paso 2**
+‍
 
-Tu referido deberá agregar tu código de referencia al registrarse como nuevo inversionista o acreditado en el campo que dice **"¿Tienes código de referencia?"**.
+Entra a tu cuenta desde una computadora y haz clic en **Ajustes > Programa de referidos.** Copia el código directamente desde ese apartado y compártelo con la persona que quieras invitar.
 
-**Paso 3**
+‍
 
-Si el usuario que se registra es inversionista e invierte durante el primer mes, a partir de su fecha de registro, tú recibirás las siguientes bonificaciones:
+Tu referido deberá capturarlo en el campo correspondiente del formulario de registro. **El código no puede agregarse después.**
 
-En caso de que tu referido sea un acreditado y su préstamo sea entregado, las bonificaciones serán las siguientes:
+‍
 
-**Consideraciones**
+#### **¿Cómo funciona el programa de referidos paso a paso?**
 
-  * Será requisito indispensable que el inversionista o acreditado referido capture el código al momento de su registro. No será válido referir por otro medio ni en otro momento.
+‍‍
+
+1\. Copia y comparte tu código. Entra a **Ajustes > Programa de referidos** desde tu cuenta y envíalo a una persona que aún no esté registrada en yotepresto.
+
+2\. Tu referido se registra con el código que le compartiste. Debe ingresarlo al crear su cuenta, ya sea como nuevo inversionista o como solicitante de crédito.
+
+3\. Tu referido cumple las condiciones y recibes la bonificación. Una vez que validamos los requisitos, depositamos la bonificación conforme a las condiciones de la promoción.
+
+#### **¿Cuánto puedes ganar por un referido?**
+
+‍
+
+La bonificación depende del tipo de referido, del monto que invierta o del crédito que reciba y de las condiciones de la promoción vigente. Consulta nuestros [**Términos y condiciones**](https://www.yotepresto.com/terminos-condiciones). Entra al apartado **Promociones vigentes** y busca **Referidos promo inversionistas**.
+
+‍
+
+#### **Reglas**
+
+‍
+
+Para que la referencia sea válida, toma en cuenta lo siguiente:
+
+‍
+
+  * El código debe capturarse durante el registro. No se acepta enviarlo después por correo, WhatsApp u otro medio.
 
 
 
 ‍
 
-  * El código sólo es válido para referir a nuevos inversionistas o nuevos acreditados. En el caso de estos últimos (nuevos acreditados), sólo se podrán referir aquellos que se registren a partir del 6 de enero de 2020.
+  * Tu referido debe ser un usuario nuevo. El programa aplica a personas que se registran por primera vez.
 
 
 
 ‍
 
-  * En caso de que un usuario referenciado tenga más de una cuenta abierta en yotepresto.com, se considerarán la fecha y el código de referencia de su primer registro.
+  * No se permite la autorreferencia. Si ya eres inversionista, no puedes referirte a ti mismo como solicitante de crédito.
 
 
 
 ‍
 
-  * Cuando un usuario se registre con tu código, te lo notificaremos vía correo el lunes posterior a su registro.
+  * Si tu referido tiene más de una cuenta, se consideran la fecha y el código de su primer registro.
 
 
 
 ‍
 
-  * La bonificación se realizará un mes después de la fecha en la que se haya registrado tu referido y se depositará en tu cuenta de yotepresto.com. Dichos recursos podrás reinvertirlos o retirarlos.
+  * La inversión o la entrega del crédito deben cumplir los montos y plazos de la promoción.
 
 
 
 ‍
 
-  * Para la bonificación de usuarios referidos como inversionistas, sólo se considerarán los préstamos entregados durante el primer mes a partir de la fecha de registro de tu referido.
-
-
-
-‍
-
-  * Para la bonificación de usuarios referidos como acreditados, se entregará 10 días hábiles después de que se les haya entregado el crédito.
-
-
-
-‍
-
-  * Los beneficios de este programa no son acumulables con otras promociones, cupones o programas.
-
-
-
-‍
-
-**¿Tienes alguna duda?**
-
-‍
-
-Si tienes alguna duda sobre nuestro programa de referidos o necesitas más información, ¡contáctanos! Será un placer atenderte. Para ello, te recordamos los siguientes medios de contacto:
-
-‍
-
-  * 3323326306
-
-
-
-‍
-
-  * inversionistas@yotepresto.com
-
-
-
-‍
-
-  * [www.yotepresto.com](https://www.yotepresto.com/)
+  * Las bonificaciones no se acumulan con otras promociones, cupones o programas.
 
 
 
@@ -979,29 +1010,6 @@ Actualmente, México se ubica en el séptimo lugar del mundo en el uso de los se
 ---
 
 ## Preguntas frecuentes de inversionistas
-
-### ¿Qué son los estatus de mis cuentas agregadas?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/15687357118477--Qu%C3%A9-son-los-estatus-de-mis-cuentas-agregadas
-Actualizado: 2023-08-24T17:31:40Z
-
-Por tu seguridad, validamos de manera automática que tus cuentas agregadas estén a tu nombre, de esta manera nos aseguramos de que sólo tú tengas acceso a tus recursos.
-
-**¿Qué significa cada estatus?**
-
-  * **Validando.** Estamos confirmando que la cuenta esté a tu nombre, este proceso puede tomar hasta cinco días hábiles.
-
-
-
-  * **Validada.** Hemos confirmado que la cuenta está a tu nombre, ya puedes utilizarla para hacer retiros.
-
-
-
-  * **Inválida.** No pudimos validar que tu cuenta esté a tu nombre. Esto puede ocurrir porque capturaste mal la cuenta, porque la cuenta está bloqueada o porque la cuenta está a nombre de otra persona.
-
-
-
-
----
 
 ### ¿Por qué se declinan las órdenes?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4403638341133--Por-qu%C3%A9-se-declinan-las-%C3%B3rdenes

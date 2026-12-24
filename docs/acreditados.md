@@ -444,25 +444,13 @@ Sí puedes, pero te sugerimos dejar pasar 6 meses para que tengas oportunidad de
 
 ### ¿Qué pasa si no pago o me atraso en mis cuotas?
 Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412578262285--Qu%C3%A9-pasa-si-no-pago-o-me-atraso-en-mis-cuotas
-Actualizado: 2026-09-17T15:55:10Z
+Actualizado: 2026-12-24T18:08:40Z
 
-La comunidad de yotepresto.com sólo puede ser exitosa y autosustentable si disminuimos al mínimo la cartera vencida, de esa forma mantenemos la confianza de los inversionistas y ellos reciben rendimientos convenientes por su dinero.
+En yotepresto reportamos en Buró de Crédito el comportamiento de pago de nuestros acreditados. Si no pagas o te atrasas, tanto tu score como tu historial tendrán un registro negativo, lo que puede limitar tu acceso al crédito, incluso, con otras instituciones.
 
-‍
-
-Para que todos ganen, es absolutamente necesario mantener un alto nivel de calidad de la cartera, eso significa que todos los acreditados paguen todas sus cuotas a tiempo.
-
-‍
-
-En caso de que te atrases, nosotros gestionaremos la cobranza de una forma profesional y ética. Te contactaremos de inmediato y trataremos de ayudarte a cumplir con los pagos atrasados.
+En caso de que te atrases, gestionaremos la cobranza de una forma profesional y ética. Te contactaremos de inmediato y trataremos de ayudarte a cumplir con los pagos atrasados.
 
 Cuando un préstamo tenga más de 90 días vencido, reforzaremos la cobranza con la ayuda de despachos especializados.
-
-‍
-
-Es muy importante saber que en yotepresto.com reportamos el comportamiento de pago de los acreditados a las sociedades de información crediticia como Buró de Crédito, ¡no arruines tu historial crediticio, es muy valioso!
-
-‍
 
 Si llegas a tener un problema para pagar, contáctanos para buscar una solución.
 
@@ -548,17 +536,13 @@ Deberás adjuntar tu documentación directamente en tu perfil, para hacerlo, ini
 
 ---
 
-### ¿Por qué fue rechazada mi solicitud?
-Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412844750861--Por-qu%C3%A9-fue-rechazada-mi-solicitud
-Actualizado: 2023-09-01T16:57:15Z
+### ¿Por qué fue rechazada mi solicitud si tengo buen score o capacidad de pago?
+Fuente: https://centrodeayuda.yotepresto.com/hc/es-419/articles/4412844750861--Por-qu%C3%A9-fue-rechazada-mi-solicitud-si-tengo-buen-score-o-capacidad-de-pago
+Actualizado: 2026-12-24T18:09:05Z
 
-Somos muy estrictos al momento de autorizar los préstamos porque el dinero que los fondea proviene de personas como tú, que desean prestarle a personas con un excelente comportamiento financiero.
+Tener un buen score es un requisito importante, pero no el único. También consideramos tu experiencia crediticia, es decir, cuántos años tienes de historial, así como los tipos de créditos y montos a los que has accedido en el pasado. Si tienes poco historial o no has manejado líneas de crédito similares al monto que estás solicitando, eso puede ser el motivo del rechazo.
 
-Generalmente, los principales motivos de rechazo son los siguientes:
-
-1\. Por tener un bajo score. Tu solicitud no fue aprobada porque tu score en Buró de Crédito fue demasiado bajo. Esto puede deberse a varias razones, algunas de ellas pueden ser tener una cuenta atrasada, haber tenido un retraso recientemente o tener poco tiempo con historial de crédito.
-
-2\. Por capacidad de pago. Si este es tu caso, la solicitud fue rechazada porque el pago mensual que solicitaste, tomando en cuenta los ingresos reportados, podría comprometer tus finanzas.
+Del mismo modo, en yotepresto calificamos tu capacidad de pago en función de tus ingresos y nivel de endeudamiento actuales. Si consideramos que el pago mensual de tu préstamo con nosotros comprometería (totalmente o de manera importante) tu situación financiera, es posible que rechacemos tu solicitud.
 
 
 ---
